@@ -1,15 +1,17 @@
-# ¿Quiénes son los desarrolladores de este grandioso juego?
+# :computer: ¿Quiénes son los desarrolladores RISK TAKER - FUN MAKER? :computer:
 
-# Juan Esteban Granada O'Brien
+## :man_technologist: Juan Esteban Granada O'Brien
 
 <img src="https://github.com/Juaness06/Risk_taker-fun_maker/assets/134427814/6b8a9104-a22a-4f15-891d-eadd12ffee74" alt="Grani" width="400" height="400">
 
 * 20 años, apasionado por el cine, el futbol y la música.
 * Fun Fact: Le gusta estudiar con vallenato
 
-----------------------------------------------------------------------
 
-# Hermann Hernández
+***
+
+
+## :man_technologist: Hermann Hernández
 
 <img src="https://github.com/Juaness06/Risk_taker-fun_maker/assets/134427814/467a4e9e-fa7e-4c79-950b-136a2c11f9d0" alt="Hermann" width="300" height="400">
 
