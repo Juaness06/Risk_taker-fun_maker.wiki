@@ -1,5 +1,5 @@
-# Risk-el-mejor-juego-de-mesa-del-mundo-mundial
-# Por Juan Esteban Granada & Hermann Hernandez
+# Risk El Mejor Juego De Mesa Del Mundo Mundial
+## Por Juan Esteban Granada & Hermann Hernandez
 
 Hola jugador, en este archivo encontraras toda la información relacionada para entender en que consiste el juego de mesa Risk
 
