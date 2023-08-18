@@ -7,6 +7,10 @@ permitidos y sus parámetros.
 
 Lo primero que tenemos que hacer es compilar y encadenar el código para después ejecutar el programa, para esto vamos a digitar los siguientes comandos en la terminal:
 
+```
+g++ -std=c++11 -c entreaCero.cpp
+```
+
   - `g++ -std=c++11 -c entreaCero.cpp` = Compilar
   - `g++ -std=c++11 -o ejecutable_entregaCero entregaCero.o` = Encadenar
   - `./ejecutable_entregaCero` = Ejecutar el programa
