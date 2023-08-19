@@ -28,7 +28,7 @@ Para el juego, encontrarás un tablero con 42 territorios diferentes. Estos terr
 ***
 
 ## :crossed_swords: Ejercito :crossed_swords:
-__Para la ocupación de los territorios cada jugador tendrá su propio ejército, con un color que los diferencia.__
+__Para la ocupación de los territorios cada jugador tendrá su propio ejército, con un color que los diferencia. los ejércitos están conformados por infantería, caballería y artillería__
 
 ### :military_helmet: Infantería :military_helmet:
 * **Representa 1 unidad de ejército**
@@ -39,4 +39,44 @@ __Para la ocupación de los territorios cada jugador tendrá su propio ejército
 ### :gun: Artillería :gun:
 * **Representa 10 unidades de ejercito**
 
+***
 
+## :black_joker: Tarjetas :black_joker:
+
+El juego incluye 56 cartas: 
+* 42 marcadas con un territorio :world_map: y el dibujo de una infantería :military_helmet:, una caballería :horse: o una artillería :gun:.
+* 2 cartas “comodín” :black_joker: con los tres dibujos.
+* 12 cartas de Misión Secreta. 
+
+Las cartas con los territorios se entregan en cada turno al jugador que ha ocupado un territorio. Las cartas con los ejércitos pueden usarse para solicitar unidades de ejército adicionales en el turno del jugador. Las cartas de Misión Secreta se utilizan sólo en la variante por misiones del juego.
+
+***
+
+## :arrow_forward: Inicio del juego :video_game:
+El juego comienza con la ocupación de los territorios por los jugadores participantes. Para esto:
+1. Cada jugador define el color con el que quiere participar. (🔴, 🔵, 🟢, 🟡, 🟠, 🟣)
+2. Toma una cantidad específica de unidades de infantería :military_helmet: (esto se define de acuerdo a cuantas personas vayan a participar). 
+   * 3️⃣ jugadores, cada uno toma 35 :military_helmet: infanterías. 
+   * 4️⃣ jugadores, cada uno toma 30 :military_helmet: infanterías.
+   * 5️⃣ jugadores, cada uno toma 25 :military_helmet: infanterías. 
+   * 6️⃣ jugadores, cada uno toma 20 :military_helmet: infanterías. 
+3. Por turnos cada jugador va :round_pushpin: ubicando una pieza de infantería :military_helmet: en un territorio :world_map: que él escoja, hasta que todos los territorios hayan sido ocupados por los jugadores, y todas las piezas de infantería asignadas hayan sido ubicadas en el tablero.
+
+***
+
+## :page_with_curl: Reglas :book:
+
+Listo para la acción en Risk®. En cada turno, tienes la oportunidad de planificar tus movimientos para conquistar territorios enemigos y dominar el tablero. Aquí te presento los pasos que seguirás:
+
+1. Refuerza tus filas: Comenzarás tu turno sumando nuevas unidades a tu ejército. ¿Cómo? Aquí está la clave:
+   * Territorios: Cuenta los territorios que posees, divídelos entre 3 y reclama ese número de unidades extras.
+   * Continentes: Si controlas todos los territorios de un continente, ¡obtienes unidades adicionales! Por ejemplo, América del Sur o Australia te darán 2 unidades, mientras que África te premiará con 3, y así sucesivamente.
+   * Cartas: Si reúnes 3 cartas con el mismo dibujo, los tres dibujos o una combinación especial, canjéalas por más unidades. ¡Las cartas pueden ser tus aliadas estratégicas para obtener refuerzos!
+
+2. ¡Al Ataque!: Escoge un territorio que controlas y prepárate para la batalla. Puedes atacar territorios vecinos, incluso aquellos conectados por líneas. Lanzarás 3 dados rojos si eres el atacante y 2 dados blancos si eres el defensor. ¡Los dados decidirán el resultado! Si tus números son mayores, ganarás unidades del enemigo; si son menores, podrías perder unidades. ¡Estrategia y suerte se unen en esta fase! Y recuerda, como atacante, tienes una ventaja: puedes escoger los mejores dados para ti.
+
+3. Reforzar tu posición: Antes de terminar tu turno, tienes la oportunidad de mover unidades de un territorio a otro para fortalecer tus posiciones.
+
+Y este emocionante ciclo continúa hasta que un solo jugador domine los 42 territorios del tablero, ¡coronándose como el campeón supremo de Risk®! Pero ojo, en algunas versiones del juego, también puedes ganar cumpliendo tu Misión Secreta. 
+
+¡Es hora de tomar decisiones estratégicas, desatar tu valentía y conquistar el mundo en Risk®! ¿Estás listo para el desafío? ¡Adelante, comandante!
