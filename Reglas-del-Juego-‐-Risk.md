@@ -28,6 +28,7 @@ Para el juego, encontrarás un tablero con 42 territorios diferentes. Estos terr
 ***
 
 ## :crossed_swords: Ejercito :crossed_swords:
+__Para la ocupación de los territorios cada jugador tendrá su propio ejército, con un color que los diferencia.__
 
 ### :military_helmet: Infantería :military_helmet:
 * **Representa 1 unidad de ejército**
