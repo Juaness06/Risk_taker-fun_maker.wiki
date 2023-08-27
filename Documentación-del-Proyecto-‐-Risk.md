@@ -6,7 +6,7 @@ _**El programa de este proyecto esta destinado a compilarse y ejecutarse en una 
 Comando de compilación y encadenación (escribir en la terminal):
 
 ```
-g++ -std:c++11 -o risk_ejec rick.cpp 
+g++ -std=c++11 -o risk ImplemenTAD.cxx main.cpp
 ```
 Comando de ejecución (escribir en la terminal):
 ```
@@ -14,221 +14,207 @@ Comando de ejecución (escribir en la terminal):
 ```
 1. Introducción:
 
-   En este documento se presenta una descripción completa del proyecto de implementación del juego de mesa "Risk" utilizando programación. El objetivo 
-   principal del proyecto es desarrollar una versión digital del juego que permita a los usuarios disfrutar de la experiencia del juego de mesa "Risk" en 
-   una plataforma virtual. El juego contará con características esenciales como la creación y gestión de ejércitos, la conquista de territorios y la 
-   estrategia global.
+   * En este documento se presenta una descripción completa del proyecto de implementación del juego de mesa "Risk" utilizando programación. El objetivo 
+     principal del proyecto es desarrollar una versión digital del juego que permita a los usuarios disfrutar de la experiencia del juego de mesa "Risk" 
+     en una plataforma virtual. El juego contará con características esenciales como la creación y gestión de ejércitos, la conquista de territorios y la 
+     estrategia global.
    
 2. Marco Teórico
 
-   En este apartado, se explorarán los conceptos fundamentales y teorías relevantes para comprender la base del juego de mesa "Risk" y su implementación 
-   en un entorno de programación.
+   * En este apartado, se explorarán los conceptos fundamentales y teorías relevantes para comprender la base del juego de mesa "Risk" y su 
+     implementación en un entorno de programación.
 
-    **Comandos:**
+* Comandos:
 
-    Es una instrucción textual que se ingresa para comunicarse con el sistema operativo y ejecutar diversas acciones, como ejecutar programas, manipular 
-    archivos o realizar tareas específicas.
+  * Es una instrucción textual que se ingresa para comunicarse con el sistema operativo y ejecutar diversas acciones, como ejecutar programas, manipular 
+   archivos o realizar tareas específicas.
 
-    **Funcionalidad:**
+  * Funcionalidad:
 
-    Se refiere a la capacidad de un sistema, programa o dispositivo para realizar tareas o acciones específicas de manera efectiva y con un propósito 
-    definido. 
+    * Se refiere a la capacidad de un sistema, programa o dispositivo para realizar tareas o acciones específicas de manera efectiva y con un propósito 
+      definido. 
     
-    **Juego de Mesa "Risk":**
+* Juego de Mesa "Risk":
 
-     "Risk" es un juego de estrategia de conquista territorial diseñado por Albert Lamorisse en 1957. El juego se juega en un tablero dividido en 
-     regiones y continentes, y los jugadores toman el papel de líderes militares que compiten por la conquista global. Los jugadores despliegan tropas, 
-     atacan a sus oponentes y se enfrentan a decisiones estratégicas para lograr el objetivo final: dominar el mundo.
+    * "Risk" es un juego de estrategia de conquista territorial diseñado por Albert Lamorisse en 1957. El juego se juega en un tablero dividido en 
+       regiones y continentes, y los jugadores toman el papel de líderes militares que compiten por la conquista global. Los jugadores despliegan tropas, 
+       atacan a sus oponentes y se enfrentan a decisiones estratégicas para lograr el objetivo final: dominar el mundo.
 
-     **Elementos del Juego:**
+* Elementos del Juego:
      
-      **Territorios:**
+   * Territorios:
 
-      El tablero de juego se compone de territorios interconectados. Cada territorio puede ser controlado por un jugador y contiene un número 
-      variable de tropas.
+      * El tablero de juego se compone de territorios interconectados. Cada territorio puede ser controlado por un jugador y contiene un número 
+        variable de tropas.
 
-     **Ejércitos:** 
+   * Ejércitos:
 
-     Los jugadores tienen ejércitos que utilizan para controlar territorios y lanzar ataques. El número de ejércitos disponibles depende de la 
-     cantidad de territorios controlados y el canjeo de cartas de territorio.
+     * Los jugadores tienen ejércitos que utilizan para controlar territorios y lanzar ataques. El número de ejércitos disponibles depende de la 
+       cantidad de territorios controlados y el canjeo de cartas de territorio.
 
-     **Fases de Juego:** 
+   * Fases de Juego:
 
-     "Risk" consta de tres fases: colocación de ejércitos, ataque y fortificación. En la fase de colocación, los jugadores refuerzan sus 
-     territorios con nuevas tropas. La fase de ataque permite a los jugadores conquistar territorios enemigos a través de batallas con dados. La fase de 
-     fortificación permite el movimiento de ejércitos entre territorios propios.
+     * "Risk" consta de tres fases: colocación de ejércitos, ataque y fortificación. En la fase de colocación, los jugadores refuerzan sus 
+        territorios con nuevas tropas. La fase de ataque permite a los jugadores conquistar territorios enemigos a través de batallas con dados. La fase 
+        de fortificación permite el movimiento de ejércitos entre territorios propios.
 
-     **Cartas de Territorio:** 
+   * Cartas de Territorio:
 
-     Los territorios se asocian con cartas que los jugadores obtienen al conquistar un territorio. Las cartas se pueden canjear por 
-     ejércitos adicionales.
+     * Los territorios se asocian con cartas que los jugadores obtienen al conquistar un territorio. Las cartas se pueden canjear por 
+       ejércitos adicionales.
 
-     **Continentes:** 
+   * Continentes:
 
-     Los territorios están agrupados en continentes, y si un jugador controla todos los territorios de un continente, recibe un bono de ejércitos en la 
-     fase de colocación.
+     * Los territorios están agrupados en continentes, y si un jugador controla todos los territorios de un continente, recibe un bono de ejércitos en la 
+       fase de colocación.
    
 3. Etapas del proyecto
 
-   3.1 Entrega 0: 
+ * Entrega 0: 
 
-     La entrega inicial corresponderá únicamente a la interfaz de usuario necesaria para interactuar con el sistema. De
-     esta forma, se verificará el indicador de línea del comando, y que el sistema realice la validación de los comandos
-     permitidos y sus parámetros.
+   * La entrega inicial corresponderá únicamente a la interfaz de usuario necesaria para interactuar con el sistema. De esta forma, se verificará el 
+     indicador de línea del comando, y que el sistema realice la validación de los comandos permitidos y sus parámetros.
 
-3.2 Entrega 1: 
+ * Entrega 1: 
 
-- Componente 1 completo y funcional. Esta entrega tendrá una sustentación durante la correspondiente sesión de
-  clase, y se compone de: (30%) Documento de diseño. El documento de diseño debe seguir las pautas de ingeniería que usted ya
-  conoce: descripción de entradas, salidas y condiciones para el procedimiento principal y las operaciones
-  auxiliares (comandos). Para la descripción de los TADs utilizados, debe seguirse la plantilla definida en
-  clase. Además, se exigirán esquemáticos (diagramas, gráficos, dibujos) que describan el funcionamiento
-  general de las operaciones (comandos) principales.
+   * Componente 1 completo y funcional. Esta entrega tendrá una sustentación durante la correspondiente sesión de clase, y se compone de: (30%) Documento 
+     de diseño. El documento de diseño debe seguir las pautas de ingeniería que usted ya conoce: descripción de entradas, salidas y condiciones para el 
+     procedimiento principal y las operaciones auxiliares (comandos). Para la descripción de los TADs utilizados, debe seguirse la plantilla definida en 
+     clase. Además, se exigirán esquemáticos (diagramas, gráficos, dibujos) que describan el funcionamiento general de las operaciones (comandos) 
+     principales.
 
-- (5%) Plan de pruebas Para el comando inicializar.
+   * Plan de pruebas Para el comando inicializar.
 
-- (55%) Código fuente compilable en el compilador gnu-g++ v4.0.0 (mínimo). Este porcentaje de la entrega
-  será un promedio de la evaluación de cada comando.
+   * Código fuente compilable en el compilador gnu-g++ v4.0.0 (mínimo). Este porcentaje de la entrega será un promedio de la evaluación de cada 
+     comando.
 
+* Entrega 2:
 
-3.3 (30%) Entrega 2:
+  * Completar la funcionalidad que aún no haya sido desarrollada de la primera entrega. Se debe generar un acta de evaluación de la entrega 
+    anterior  (incluirla al principio del documento de diseño) que detalle los comentarios textuales (literales) hechos a la entrega y la forma en la que 
+    se corrigieron, arreglaron o completaron para la segunda entrega.
 
-- (15%) Completar la funcionalidad que aún no haya sido desarrollada de la primera entrega. Se debe generar
-  un acta de evaluación de la entrega anterior (incluirla al principio del documento de diseño) que detalle
-  los comentarios textuales (literales) hechos a la entrega y la forma en la que se corrigieron, arreglaron o
-  completaron para la segunda entrega.
+  * Documento de diseño. El documento de diseño debe seguir las pautas de ingeniería que usted ya conoce: descripción de entradas, salidas y 
+    condiciones para el procedimiento principal y las operaciones auxiliares. Para la descripción de los TADs utilizados, debe seguirse la plantilla 
+    definida en clase. Además, se exigirán esquemáticos (diagramas, gráficos, dibujos) que describan el funcionamiento general de las
+    operaciones (comandos) principales.
 
-- (25%) Documento de diseño. El documento de diseño debe seguir las pautas de ingeniería que usted ya
-  conoce: descripción de entradas, salidas y condiciones para el procedimiento principal y las operaciones
-  auxiliares. Para la descripción de los TADs utilizados, debe seguirse la plantilla definida en clase. Además,
-  se exigirán esquemáticos (diagramas, gráficos, dibujos) que describan el funcionamiento general de las
-  operaciones (comandos) principales.
+  * Plan de pruebas. Adjuntar al documento de diseño un plan de pruebas, que siga las pautas vistas en clase, para el comando guardar_comprimido.
 
-- (5%) Plan de pruebas. Adjuntar al documento de diseño un plan de pruebas, que siga las pautas vistas en
-  clase, para el comando guardar_comprimido.
+  * Código fuente compilable en el compilador gnu-g++ v4.0.0 (mínimo). Este porcentaje de la entrega será un promedio de la evaluación de cada 
+    comando.
 
-- (45%) Código fuente compilable en el compilador gnu-g++ v4.0.0 (mínimo). Este porcentaje de la entrega
-  será un promedio de la evaluación de cada comando.
+  * Sustentación con participación de todos los miembros del grupo.
 
-- (10%) Sustentación con participación de todos los miembros del grupo.
+* Entrega 3:
 
-3.4 (30%) Entrega 3:
+  * Completar la funcionalidad que aún no haya sido desarrollada de la primera y segunda entregas. Se debe generar un acta de evaluación de la 
+    entrega anterior (incluirla al principio del documento de diseño) que detalle los comentrios textuales (literales) hechos a la entrega y la forma en 
+    la que se corrigieron, arreglaron o completaron para la tercera entrega.
 
-- (15%) Completar la funcionalidad que aún no haya sido desarrollada de la primera y segunda entregas. Se
-  debe generar un acta de evaluación de la entrega anterior (incluirla al principio del documento de diseño) que
-  detalle los comentrios textuales (literales) hechos a la entrega y la forma en la que se corrigieron, arreglaron
-  o completaron para la tercera entrega.
+  * Documento de diseño. El documento de diseño debe seguir las pautas de ingeniería que usted ya conoce: descripción de entradas, salidas y 
+    condiciones para el procedimiento principal y las operaciones auxiliares. Para la descripción de los TADs utilizados, debe seguirse la plantilla 
+    definida en clase. Además, se exigirán esquemáticos (diagramas, gráficos, dibujos) que describan el funcionamiento general de las
+    operaciones (comandos) principales.
 
-- (25%) Documento de diseño. El documento de diseño debe seguir las pautas de ingeniería que usted ya
-  conoce: descripción de entradas, salidas y condiciones para el procedimiento principal y las operaciones
-  auxiliares. Para la descripción de los TADs utilizados, debe seguirse la plantilla definida en clase. Además,
-  se exigirán esquemáticos (diagramas, gráficos, dibujos) que describan el funcionamiento general de las
-  operaciones (comandos) principales.
+  * Plan de pruebas. Adjuntar al documento de diseño un plan de pruebas, que siga las pautas vistas en clase, para el comando costo_conquista.
 
-- (5%) Plan de pruebas. Adjuntar al documento de diseño un plan de pruebas, que siga las pautas vistas en
-  clase, para el comando costo_conquista.
+  * Código fuente compilable en el compilador gnu-g++ v4.0.0 (mínimo).
 
-- (45%) Código fuente compilable en el compilador gnu-g++ v4.0.0 (mínimo). Este porcentaje de la entrega
-  será un promedio de la evaluación de cada comando.
-
-- (10%) Sustentación con participación de todos los miembros del grupo.
+  * Sustentación con participación de todos los miembros del grupo.
 
 4. Desarrollo del proyecto
 
-Entrega 0:
+* Entrega 0:
 
-Se verá un carácter `$` que iniciara la terminal lista para escribir los comandos.
+  * Se verá un carácter `$` que iniciara la terminal lista para escribir los comandos.
 
-La lista de comandos es la siguiente: 
+    * La lista de comandos es la siguiente: 
 
- El comando `inicializar` tiene la siguiente función: 
+      * El comando `inicializar` tiene la siguiente función: 
 
-  Realiza las operaciones necesarias para inicializar el juego, de acuerdo a las instrucciones entregadas. De esta forma, el comando debería preguntar la 
-  cantidad de jugadores, para cada jugador su nombre o identificador, y luego, por turnos,  preguntar a cada jugador en qué territorio desea ubicar sus 
-  unidades de ejército. En cada turno, el jugador solo puede indicar un único territorio a ocupar. En este comando es clave utilizar una interfaz 
-  adecuada de asignación de territorios que sea fácil de seguir para los jugadores en pantalla.
+        * Realiza las operaciones necesarias para inicializar el juego, de acuerdo a las instrucciones entregadas. De esta forma, el comando debería 
+          preguntar la cantidad de jugadores, para cada jugador su nombre o identificador, y luego, por turnos,  preguntar a cada jugador en qué 
+          territorio desea ubicar sus  unidades de ejército. En cada turno, el jugador solo puede indicar un único territorio a ocupar. En este comando 
+          es clave utilizar una interfaz adecuada de asignación de territorios que sea fácil de seguir para los jugadores en pantalla.
 
-  Al escribir este comando vamos a ver una salida por pantalla `El juego ya ha sido inicializado` y después nos preguntará la cantidad de jugadores
-  que van a jugar y sucesivamente el programa nos pedirá asignar un nombre o identificador para el jugador, el siguiente paso es la repartición de
-  los territorios, los turnos para escoger los territorios son de acuerdo al nombre o identificador que se digitó en orden. Se desplegará un menú
-  con los continentes y dentro de cada continente hay un menú con los territorios disponibles, se escoge el territorio y este dejará de estar disponible
-  y no se mostrará más adelante en los siguientes turnos.
+        * Al escribir este comando vamos a ver una salida por pantalla `El juego ya ha sido inicializado` y después nos preguntará la cantidad de 
+          jugadores que van a jugar y sucesivamente el programa nos pedirá asignar un nombre o identificador para el jugador, el siguiente paso es la 
+          repartición de los territorios, los turnos para escoger los territorios son de acuerdo al nombre o identificador que se digitó en orden. Se 
+          desplegará un menú con los continentes y dentro de cada continente hay un menú con los territorios disponibles, se escoge el territorio y este 
+          dejará de estar disponible y no se mostrará más adelante en los siguientes turnos.
 
-  El comando `guardar <nombre_del_archivo>` tiene la siguiente función:
+       * El comando `guardar <nombre_del_archivo>` tiene la siguiente función:
 
-  - El estado actual del juego es guardado en un archivo de texto. El archivo debe contener la
-    cantidad de jugadores, y para cada jugador debe almacenar su nombre, su color de jugador, la cantidad
-    de países que ocupa, el identificador de cada país junto con la cantidad de unidades de ejército en él, la
-    cantidad de tarjetas que posee y el identificador de cada tarjeta. 
+         * El estado actual del juego es guardado en un archivo de texto. El archivo debe contener la cantidad de jugadores, y para cada jugador debe 
+           almacenar su nombre, su color de jugador, la cantidad de países que ocupa, el identificador de cada país junto con la cantidad de unidades de 
+           ejército en él, la cantidad de tarjetas que posee y el identificador de cada tarjeta. 
 
-  - Al escribir este comando nos mostrará unos posibles mensajes por pantalla:
+            * Al escribir este comando nos mostrará unos posibles mensajes por pantalla:
     
-    `Esta partida no ha sido inicializada correctamente` si el juego no se ha inicializado correctamente
+              `Esta partida no ha sido inicializada correctamente` si el juego no se ha inicializado correctamente
     
-    `La partida ha sido guardada correctamente` si el comando cumplió su función correctamente
+              `La partida ha sido guardada correctamente` si el comando cumplió su función correctamente
     
-    `La partida no ha sido guardada correctamente` si el comando no cumplió su funcionalidad
+              `La partida no ha sido guardada correctamente` si el comando no cumplió su funcionalidad
 
-  - Para esta entrega la funcionalidad del comando no ha sido implementada, los mensajes por pantalla sí son funcionales dentro
-    del código ya que es el objetivo de la entrega
+         * Para esta entrega la funcionalidad del comando no ha sido implementada, los mensajes por pantalla sí son funcionales dentro del código ya que 
+           es el objetivo de la entrega
 
-  El comando `guardar_comprimido <nombre_archivo>` tiene la siguiente función:
+    * El comando `guardar_comprimido <nombre_archivo>` tiene la siguiente función:
 
-  - El estado actual del juego es guardado en un archivo binario (con extensión .bin) con la
-    información comprimida, utilizando la codificación de Huffman.
+       * El estado actual del juego es guardado en un archivo binario (con extensión .bin) con la información comprimida, utilizando la codificación de 
+         Huffman.
 
-    `Esta partida no ha sido inicializada correctamente` si el juego no se inicializado correctamente
+         `Esta partida no ha sido inicializada correctamente` si el juego no se inicializado correctamente
     
-    `La partida ha sido codificada y guardada correctamente` si el comando cumplió su función correctamente
+         `La partida ha sido codificada y guardada correctamente` si el comando cumplió su función correctamente
     
-    `La partida no ha sido codificada ni guardada correctamente` si el comando no cumplió su funcionalidad
+         `La partida no ha sido codificada ni guardada correctamente` si el comando no cumplió su funcionalidad
 
-  - Para esta entrega la funcionalidad del comando no ha sido implementada, los mensajes por pantalla sí son funcionales dentro
-    del código ya que es el objetivo de la entrega.
+       * Para esta entrega la funcionalidad del comando no ha sido implementada, los mensajes por pantalla sí son funcionales dentro del código ya que es 
+         el objetivo de la entrega.
 
-  El comando  `inicializar <nombre_archivo>` tiene la siguiente función:
+    * El comando  `inicializar <nombre_archivo>` tiene la siguiente función:
 
-  - Inicializa el juego con los datos contenidos en el archivo identificado por <nombre_archivo>.
+      * Inicializa el juego con los datos contenidos en el archivo identificado por <nombre_archivo>.
 
-    `El juego ya ha sido inicializado` si el juego se inicializó correctamente
+        `El juego ya ha sido inicializado` si el juego se inicializó correctamente
     
-    `“nombre_archivo” no contiene información válida para inicializa el juego.` si cuando leyó el archivo no encontró datos compatibles con una partida 
-      Risk
+        `“nombre_archivo” no contiene información válida para inicializa el juego.` si cuando leyó el archivo no encontró datos compatibles con una 
+         partida Risk
 
-  - Para esta entrega la funcionalidad del comando no ha sido implementada, los mensajes por pantalla sí son funcionales dentro del código ya que es el 
-    objetivo de la entrega.
+      * Para esta entrega la funcionalidad del comando no ha sido implementada, los mensajes por pantalla sí son funcionales dentro del código ya que es 
+        el objetivo de la entrega.
 
-  El comando `costo_conquista <territorio>` tiene la siguiente función:
+    * El comando `costo_conquista <territorio>` tiene la siguiente función:
 
-  - El programa debe calcular el costo y la secuencia de territorios a ser conquistados para lograr controlar el territorio dado por el usuario. El 
-    territorio desde donde debe atacar debe ser aquel que el jugador tenga controlado más cerca al dado por el jugador. Esta información se analiza desde 
-    el punto de vista del jugador que tiene el turno de juego.
+      * El programa debe calcular el costo y la secuencia de territorios a ser conquistados para lograr controlar el territorio dado por el usuario. El 
+        territorio desde donde debe atacar debe ser aquel que el jugador tenga controlado más cerca al dado por el jugador. Esta información se analiza 
+        desde el punto de vista del jugador que tiene el turno de juego.
 
-    `Esta partida no ha sido inicializada correctamente` Cuando la partida no se ha inicializado
+        `Esta partida no ha sido inicializada correctamente` Cuando la partida no se ha inicializado
     
-    `Esta partida ya tuvo un ganador` Si la partida ya tuvo un ganador
+        `Esta partida ya tuvo un ganador` Si la partida ya tuvo un ganador
     
-    `Para conquistar el territorio <territorio>, debe atacar desde <territorio_1>,
-     pasando por los territorios <territorio_2>, <territorio_3>, ..., <territorio_m>. Debe
-     conquistar <n> unidades de ejército.` Cuando el comando funciono correctamente
+        `Para conquistar el territorio <territorio>, debe atacar desde <territorio_1>, pasando por los territorios <territorio_2>, <territorio_3>, ..., 
+         <territorio_m>. Debe conquistar <n> unidades de ejército.` Cuando el comando funciono correctamente
 
-     - Para esta entrega la funcionalidad del comando no ha sido implementada, los mensajes por pantalla sí son funcionales dentro
+     * Para esta entrega la funcionalidad del comando no ha sido implementada, los mensajes por pantalla sí son funcionales dentro
        del código ya que es el objetivo de la entrega.
 
-  El comando `conquista_mas_barata` tiene la siguiente función:
+    * El comando `conquista_mas_barata` tiene la siguiente función:
 
-  - De todos los territorios posibles, calcular aquel que pueda implicar un menor número de
-    unidades de ejército perdidas. Esta información se analiza desde el punto de vista del jugador que tiene él
-    turno de juego.
+      * De todos los territorios posibles, calcular aquel que pueda implicar un menor número de unidades de ejército perdidas. Esta información se 
+        analiza desde el punto de vista del jugador que tiene él turno de juego.
 
-    `Esta partida no ha sido inicializada correctamente` Cuando la partida no se ha inicializado
+        `Esta partida no ha sido inicializada correctamente` Cuando la partida no se ha inicializado
     
-    `Esta partida ya tuvo un ganador` Si la partida ya tuvo un ganador
+        `Esta partida ya tuvo un ganador` Si la partida ya tuvo un ganador
     
-    `La conquista más barata es avanzar sobre el territorio <territorio_1>
-    desde el territorio <territorio_2>. Para conquistar el territorio <territorio_1>, debe
-    atacar desde <territorio_2>, pasando por los territorios <territorio_3>, <territorio_4>,
-    ..., <territorio_m>. Debe conquistar <n> unidades de ejército.` Cuando el comando funciono correctamente
+        `La conquista más barata es avanzar sobre el territorio <territorio_1> desde el territorio <territorio_2>. Para conquistar el territorio 
+         <territorio_1>, debe atacar desde <territorio_2>, pasando por los territorios <territorio_3>, <territorio_4>,..., <territorio_m>. Debe 
+         conquistar <n> unidades de ejército.` Cuando el comando funciono correctamente
 
-     - Para esta entrega la funcionalidad del comando no ha sido implementada, los mensajes por pantalla sí son funcionales dentro
-       del código ya que es el objetivo de la entrega.
+      * Para esta entrega la funcionalidad del comando no ha sido implementada, los mensajes por pantalla sí son funcionales dentro
+        del código ya que es el objetivo de la entrega.
