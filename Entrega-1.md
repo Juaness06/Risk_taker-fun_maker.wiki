@@ -4,13 +4,13 @@
 
 * [Dibujo de diagramación]()
 
-       * Sistema Apoyo Risk: 
+     * Sistema Apoyo Risk: 
 
-            * Conjunto mínimo de datos: 
+          * Conjunto mínimo de datos: 
 
-              * partidas, lista de Partida, representa la información de todas las partidas iniciadas y guardadas en el sistema de apoyo.  
+            * partidas, lista de Partida, representa la información de todas las partidas iniciadas y guardadas en el sistema de apoyo.  
 
-            * Comportamiento (operaciones) del objeto C                 
+          * Comportamiento (operaciones) del objeto C                 
 
               * rearPartida(), Inicia una nueva partida con la lista de jugadores, continentes y modo de juego especificados. 
 
