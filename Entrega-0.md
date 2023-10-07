@@ -1,26 +1,28 @@
-* Se verá un carácter `$` que iniciara la terminal lista para escribir los comandos.
-  * La lista de comandos es la siguiente: 
+* 💵Se verá un carácter `$` que iniciara la terminal lista para escribir los comandos💵.
 
-    * El comando `inicializar` tiene la siguiente función: 
+  * ⚜️La lista de comandos es la siguiente⚜️: 
 
-      * Realiza las operaciones necesarias para inicializar el juego, de acuerdo a las instrucciones entregadas. De esta forma, el comando debería 
-              preguntar la cantidad de jugadores, para cada jugador su nombre o identificador, y luego, por turnos,  preguntar a cada jugador en qué 
-              territorio desea ubicar sus  unidades de ejército. En cada turno, el jugador solo puede indicar un único territorio a ocupar. En este 
-              comando es clave utilizar una interfaz adecuada de asignación de territorios que sea fácil de seguir para los jugadores en pantalla.
+    * ⌨️El comando `inicializar` tiene la siguiente función⌨️: 
 
-      * Al escribir este comando vamos a ver una salida por pantalla `El juego ya ha sido inicializado` y después nos preguntará la cantidad de 
-              jugadores que van a jugar y sucesivamente el programa nos pedirá asignar un nombre o identificador para el jugador, el siguiente paso es la 
-              repartición de los territorios, los turnos para escoger los territorios son de acuerdo al nombre o identificador que se digitó en orden. Se 
-              desplegará un menú con los continentes y dentro de cada continente hay un menú con los territorios disponibles, se escoge el territorio y 
-              este dejará de estar disponible y no se mostrará más adelante en los siguientes turnos.
+      * Realiza las operaciones necesarias para inicializar el juego, de acuerdo a las instrucciones entregadas. De esta forma, el comando 
+        debería preguntar la cantidad de jugadores, para cada jugador su nombre o identificador, y luego, por turnos,  preguntar a cada 
+        jugador en qué territorio desea ubicar sus  unidades de ejército. En cada turno, el jugador solo puede indicar un único territorio a 
+        ocupar. En este comando es clave utilizar una interfaz adecuada de asignación de territorios que sea fácil de seguir para los 
+        jugadores en pantalla.
 
-    * El comando `guardar <nombre_del_archivo>` tiene la siguiente función:
+      * Al escribir este comando vamos a ver una salida por pantalla `El juego ya ha sido inicializado` y después nos preguntará la cantidad 
+        de jugadores que van a jugar y sucesivamente el programa nos pedirá asignar un nombre o identificador para el jugador, el siguiente 
+        paso es la repartición de los territorios, los turnos para escoger los territorios son de acuerdo al nombre o identificador que se 
+        digitó en orden. Se desplegará un menú con los continentes y dentro de cada continente hay un menú con los territorios disponibles, se 
+        escoge el territorio y este dejará de estar disponible y no se mostrará más adelante en los siguientes turnos.
+
+    * ⌨️El comando `guardar <nombre_del_archivo>` tiene la siguiente función⌨️:
 
       * El estado actual del juego es guardado en un archivo de texto. El archivo debe contener la cantidad de jugadores, y para cada jugador 
         debe almacenar su nombre, su color de jugador, la cantidad de países que ocupa, el identificador de cada país junto con la cantidad de 
         unidades de ejército en él, la cantidad de tarjetas que posee y el identificador de cada tarjeta. 
 
-      * Al escribir este comando nos mostrará unos posibles mensajes por pantalla:
+      * 🖥️Al escribir este comando nos mostrará unos posibles mensajes por pantalla🖥️:
     
         `Esta partida no ha sido inicializada correctamente` si el juego no se ha inicializado correctamente
     
@@ -29,12 +31,12 @@
         `La partida no ha sido guardada correctamente` si el comando no cumplió su funcionalidad
 
       * Para esta entrega la funcionalidad del comando no ha sido implementada, los mensajes por pantalla sí son funcionales dentro del código 
-        ya que es el objetivo de la entrega
+        ya que es el objetivo de la entrega.
 
-    * El comando `guardar_comprimido <nombre_archivo>` tiene la siguiente función:
+    * ⌨️El comando `guardar_comprimido <nombre_archivo>` tiene la siguiente función⌨️:
 
-      * El estado actual del juego es guardado en un archivo binario (con extensión .bin) con la información comprimida, utilizando la 
-        codificación de Huffman.
+      * 🖥️El estado actual del juego es guardado en un archivo binario (con extensión .bin) con la información comprimida, utilizando la 
+        codificación de Huffman🖥️.
 
          `Esta partida no ha sido inicializada correctamente` si el juego no se inicializado correctamente
     
@@ -45,9 +47,9 @@
       * Para esta entrega la funcionalidad del comando no ha sido implementada, los mensajes por pantalla sí son funcionales dentro del código 
         ya que es el objetivo de la entrega.
 
-   * El comando  `inicializar <nombre_archivo>` tiene la siguiente función:
+   * ⌨️El comando  `inicializar <nombre_archivo>` tiene la siguiente función⌨️:
 
-     * Inicializa el juego con los datos contenidos en el archivo identificado por <nombre_archivo>.
+     * 🖥️Inicializa el juego con los datos contenidos en el archivo identificado por <nombre_archivo>🖥️.
 
         `El juego ya ha sido inicializado` si el juego se inicializó correctamente
     
@@ -57,11 +59,11 @@
       * Para esta entrega la funcionalidad del comando no ha sido implementada, los mensajes por pantalla sí son funcionales dentro 
         del código ya que es el objetivo de la entrega.
 
-    * El comando `costo_conquista <territorio>` tiene la siguiente función:
+    * ⌨️El comando `costo_conquista <territorio>` tiene la siguiente función⌨️:
 
-      * El programa debe calcular el costo y la secuencia de territorios a ser conquistados para lograr controlar el territorio dado por el 
+      * 🖥️El programa debe calcular el costo y la secuencia de territorios a ser conquistados para lograr controlar el territorio dado por el 
         usuario. El territorio desde donde debe atacar debe ser aquel que el jugador tenga controlado más cerca al dado por el jugador. Esta 
-        información se analiza desde el punto de vista del jugador que tiene el turno de juego.
+        información se analiza desde el punto de vista del jugador que tiene el turno de juego🖥️.
 
         `Esta partida no ha sido inicializada correctamente` Cuando la partida no se ha inicializado
     
@@ -73,10 +75,10 @@
       * Para esta entrega la funcionalidad del comando no ha sido implementada, los mensajes por pantalla sí son funcionales dentro del código 
         ya que es el objetivo de la entrega.
 
-   * El comando `conquista_mas_barata` tiene la siguiente función:
+   * ⌨️El comando `conquista_mas_barata` tiene la siguiente función⌨️:
 
-     * De todos los territorios posibles, calcular aquel que pueda implicar un menor número de unidades de ejército perdidas. Esta información 
-       se analiza desde el punto de vista del jugador que tiene él turno de juego.
+     * 🖥️De todos los territorios posibles, calcular aquel que pueda implicar un menor número de unidades de ejército perdidas. Esta 
+          información se analiza desde el punto de vista del jugador que tiene él turno de juego🖥️.
 
        `Esta partida no ha sido inicializada correctamente` Cuando la partida no se ha inicializado
     
