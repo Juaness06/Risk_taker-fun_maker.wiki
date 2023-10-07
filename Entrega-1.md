@@ -1,152 +1,113 @@
-* Diseño de TADs:
+# 📝Diseño de TADs📝:
 
-* [Diagrama de relaciones]()
+* [🔷Diagrama de relaciones🔷]()
 
-* [Dibujo de diagramación]()
+* [🔶Dibujo de diagramación del diseño🔶](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Diagrama-De-Relación)
 
-     * Sistema Apoyo Risk: 
+* [🙊Plan de pruebas, inicializar🙊]()
 
-          * Conjunto mínimo de datos: 
+     * ⌨️**TAD Sistema Apoyo Risk**⌨️: 
+          * 🎩**Conjunto mínimo de datos**🎩:
+ 
+            *  partida, apuntador de tipo partida, representa el apuntador que se utilizará para acceder a las operaciones básicas de la clase 
+               partida.  
 
-            * partidas, lista de Partida, representa la información de todas las partidas iniciadas y guardadas en el sistema de apoyo.  
+          * 😵‍💫 **Comportamiento (operaciones básicas)** 😵‍💫:     
+       
+              * SistemaApoyo(), esta operación de constructor tiene como función predeterminar una partida como nula.
 
-          * Comportamiento (operaciones) del objeto C                 
+              * crearPartida(), no retorna nada, esta operación tiene como función crear una partida preguntándole al usuario la cantidad de 
+                jugadores y el modo de juego.
 
-              * rearPartida(), Inicia una nueva partida con la lista de jugadores, continentes y modo de juego especificados. 
+              * escojerTerris(Partida *partidaAct), no retorna nada, esta operación tiene como función repartir los territorios con la 
+                cantidad de jugadores asignados en crearPartida().
 
-                * Llama al constructor de partida (cantJ, listavacia de jugadores,  
+              * repartirTropas(Partida *partidaAct), no retorna nada, esta operación tiene como función repartir la tropas en los territorios 
+                previamente repartidos por el usuario.  
 
-              * CargarPartida(idPartida), Carga y retorna el estado de una partida guardada previamente. 
+   * 📌**TAD Partida**📌: 
 
-       * Partida: 
+     * 🎩 **Conjunto mínimo de datos** 🎩: 
 
-            * Conjunto mínimo de datos: 
+       * estado, cadena de caracteres, representa el estado de la partida.
 
-              * idPartida, cadena de caracteres, representa el identificador de la partida numero de 4 dígitos  
+       * jugadores, cola de objetos de tipo Jugador, representa la información de los jugadores de la partida.
 
-              * jugadores, lista de Jugador, representa la información de jugadores, misiones y tarjetas de la partida actual. 
+       * continentes, arreglo de apuntadores de tipo continentes, representa la información de continentes y territorios de la partida actual.
+ 
+       * modoDeJuego, carácter, representa el modo de juego de la partida actual.
+  
+      * 😵‍💫 **Comportamiento (operaciones básicas)** 😵‍💫: 
 
-              * continentes, arreglo de Continente, representa la información de continentes y territorios de la partida actual. 
+         * Partida(char, int), esta operación de constructor tiene como función crear la partida.
 
-              * modoDeJuego, carácter, representa el modo de juego de la partida actual  
+         * buscaJ(string), retorna un apuntador a Jugador, esta operación tiene como función buscar un jugador cuya referencia la recibe por 
+           parámetro como un cadena de caracteres que hace referencia al color del jugador.
 
-                 * M → Modo de juego tipo misión (debe cumplir con sus misiones para ganar) 
+         * buscaC(string), retorna un apuntador a a Continente, esta operación tiene como función buscar un continente cuya referencia la 
+           recibe por parámetro como un cadena de caracteres que hace referencia al continente.
 
-                 * N → Modo de juego tipo normal (debe conquistar todos los territorios para ganar) 
+  * 🗺️**TAD Continente**🗺️: 
 
-            * Comportamiento (operaciones) del objeto 
+    * 🎩 **Conjunto mínimo de datos** 🎩: 
 
-              * ObtenerJugadores(), retorna el conjunto de jugadores de la partida actual  
+        * nombreCont, cadena de caracteres, representa el nombre del continente.
 
-              * ObtenerContinentes(), retorna el conjunto de continentes de la partida actual 
+        * territorios, vector de Territorio, representa los territorios del continente.
+ 
+    * 😵‍💫 **Comportamiento (operaciones básicas)** 😵‍💫:
 
-       * Continente: 
+        * Continente(std::string), esta operación de constructor tiene como función asignar los territorios a los continentes.
 
-            * Conjunto mínimo de datos: 
+        * buscaT(std::string), retorna un apuntador a Territorio, esta operación tiene como función buscar un territorio dado por parametro 
+          por la cadena de caracteres.
 
-              * nombreCont, cadena de caracteres, representa el nombre del continente  
+  * 🌐**TAD Territorio**🌐:
 
-                * (se utiliza como identificador del continente, no hay continentes con el mismo nombre) 
+     * 🎩 **Conjunto mínimo de datos** 🎩: 
 
-              * territorios, arreglo de Territorio, representa los territorios del continente. 
+          * nombreTerri, cadena de caracteres, representa el nombre del territorio.
+ 
+          * terriAdy, vector de tipo de cadenas de caracteres, representa en los territorios adyacentes al territorio.
+ 
+          * duenoAct, apuntador de tipo Jugador, representa el nombre del dueño actual del territorio.
 
-            * Comportamiento (operaciones) del objeto 
+          * uniInfanteria, entero, representa la cantidad actual de unidades de infantería en el territorio.
 
-              * A 
+    * 😵‍💫 **Comportamiento (operaciones básicas)** 😵‍💫:
+         * Territorio(string), esta operación de constructor tiene como función asignarle un nombre al territorio dado por el parámetro y 
+           predeterminar el dueño actual del territorio.
 
-              * B 
+  * 🟡**TAD Jugador**🟡: 
 
-              * C 
+    * 🎩 **Conjunto mínimo de datos** 🎩:
+ 
+       * color, cadena de caracteres, representa el color que identifica al jugador.
 
-       * Territorio: 
+       * modoPartida, de tipo carácter, representa el modo de juego en el que se encuentra la partida.
 
-            * Conjunto mínimo de datos: 
+       * ejercito, de tipo entero, representa la cantidad de tropas que tiene el jugador.
 
-              * nombreTerri, cadena de caracteres, representa el nombre del territorio 
+       * mision, apuntador de tipo Misiones, representa la misión que el jugador tiene. 
+ 
+    * 😵‍💫 **Comportamiento (operaciones básicas)** 😵‍💫:
 
-                 * (se utiliza como identificador del territorio, no hay territorios con el mismo nombre) 
+       * Jugador(int, char, string), esta operación de constructor representa la asignación de cantidad de ejércitos, el color del jugador, y 
+         la asignación de misiones si es que el jugador las tiene.
 
-              * terriAdy, arreglo de cadenas de caracteres, representa en los territorios adyacentes al territorio. 
+       * miMision, no retorna nada, esta operación tiene como función asignarle la misión al jugador.
 
-              * duenoAct, cadena de caracteres, representa el nombre del dueño actual del territorio 
+  * 🔮TAD Misión🔮:
 
-              * uniInfanteria, entero, representa la cantidad actual de unidades de infantería en el territorio. 
+    * 🎩 **Conjunto mínimo de datos** 🎩:
+ 
+      * completada, de tipo buleano, representa si la misión esta completada.
 
-            * Comportamiento (operaciones) del objeto 
+      * cantTerri, de tipo entero, representa la cantidad de territorios que se deben conquistar.
 
-              * A 
+      * nomTerris, vector de tipo string, representa los nombres de los territorios que se deben conquistar.
+ 
+    * 😵‍💫 **Comportamiento (operaciones básicas)** 😵‍💫:
 
-              * B 
-
-              * C 
-
-       * Jugador: 
-
-            * Conjunto mínimo de datos: 
-
-              * color, cadena de caracteres, representa el color que identifica al jugador 
-
-              * ejercito, arreglo de enteros, representa las unidades de cada tipo de ejercito 
-
-                 * [0] infantería 
-
-                 * [1] caballería 
-
-                 * [2] artillería 
-
-              * tarjetas, lista de Tarjeta, representa el conjunto de tarjetas del jugador 
-
-              * misiones, lista de misiones, representa el conjunto de misiones del jugador 
-
-            * Comportamiento (operaciones) del objeto 
-
-              * AgregarJugador(jugador), agrega un jugador a la partida 
-
-              * B 
-
-              * C 
-
-       * Tarjeta 
-
-            * Conjunto mínimo de datos: 
-
-              * tipoTar, cadena de caracteres, representa el tipo de tarjeta 
-
-              * tipoEjer, cadena de caracteres, representa el tipo de ejército de la tarjeta 
-
-                 * infantería 
-
-                 * caballería 
-
-                 * artillería 
-
-              * terriTar, cadena de caracteres, representa el territorio de la tarjeta 
-
-              * nombre 
-
-            * Comportamiento (operaciones) del objeto 
-
-              * A 
-
-              * B 
-
-              * C 
-
-       * Misión:
-
-           * Conjunto mínimo de datos: 
-
-              * cantTerri, entero, representa la cantidad de territorios que necesita conquistar para ganar el juego 
-
-              * uniEjer, entero positivo, representa la unidad de ejército que necesita en cada territorio para ganar el jugo 
-
-              * nomTerris, arreglo de cadenas de caracteres, representa los nombres de los territorios que debe conquistar el jugador para ganar el 
-                juego. 
-
-           * Comportamiento (operaciones) del objeto 
-
-              * A 
-
-              * B 
-
-              * C 
+       * Mision(string), esta operación de constructor representa la creación de las misiones.
+   
