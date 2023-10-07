@@ -5,7 +5,7 @@ Hola jugador, en este archivo encontraras toda la información relacionada para 
 
 Ademas en este repositorio encontraras las multiples partes que componen el funcionamiento del juego tanto en código funcional como archivos .md para la descripción de la parte asociada
 
-1.0 Ejércitos:
+1.0 🪖Ejércitos🪖:
 
 - Para la ocupación de los territorios se utilizan 6 grupos de ejércitos, representados por pequeñas figuras que
 representan la infantería (una unidad de ejército), la caballería (una unidad de caballería equivale a 5 unidades de
@@ -14,7 +14,7 @@ colores diferentes que permiten distinguir a los jugadores participantes (verde,
 La figura 2 muestra un ejemplo de las figuras, donde el soldado representa la infantería, el caballo la caballería y
 el cañón la artillería.
 
-1.1 Tarjetas:
+1.1 🃏Tarjetas🃏:
 
 - El juego incluye también 56 cartas: 42 marcadas con un territorio y el dibujo de una infantería, una caballería o
 una artillería; 2 cartas “comodín” con los tres dibujos; y 12 cartas de Misión Secreta. Las cartas con los territorios
@@ -22,7 +22,7 @@ se entregan en cada turno al jugador que ha ocupado un territorio. Las cartas co
 solicitar unidades de ejército adicionales en el turno del jugador. Las cartas de Misión Secreta se utilizan sólo en
 la variante por misiones del juego. La figura 3 presenta algunos ejemplos de las cartas del juego.
 
-1.2 Inicio del juego:
+1.2 🕹️Inicio del juego🕹️:
 
 - El juego comienza con la ocupación de los territorios por los jugadores participantes. Para esto, cada jugador
 define el color con el que quiere participar, y luego toma una cantidad específica de unidades de infantería, de
@@ -32,7 +32,7 @@ cada uno toma 30 infanterías; para 5 jugadores, cada uno toma 25 infanterías; 
 hasta que todos los territorios hayan sido ocupados por los jugadores, y todas las piezas de infantería asignadas
 hayan sido ubicadas en el tablero.
 
-America:   
+🌎America🌎💶:   
 1. Alaska
 2. Alberta
 3. America Del Central
@@ -43,7 +43,7 @@ America:
 8. Quebec
 9. Estados Unidos Orientales
 
-Europa:
+💶Europa💶:
 1. Gran Bretaña
 2. Isalndia
 3. Europa Del Norte
@@ -52,7 +52,7 @@ Europa:
 6. Ucrania
 7. Europa Occidental
 
-Asia
+🌏Asia🌏:
 1. Afganistan
 2. China
 3. India
@@ -66,19 +66,19 @@ Asia
 11. Ural
 12. Yakutsk
 
-America del Sur
+🚌America del Sur🚌
 1. Argetina
 2. Brasil
 3. Peru
 4. Venezuela
 
-Australia
+⛵Australia⛵
 1. Australia Oriental
 2. Indonesia
 3. Nueva Guinea
 4. Australia Occidental
 
-1.4 Reglas Del Juego:
+1.4 📏Reglas Del Juego📏:
 
 - Una vez ocupados los territorios, comienza el juego, en donde en cada turno el jugador puede escoger atacar
 territorios enemigos para reclamarlos. Cada turno implica los siguientes pasos:
