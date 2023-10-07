@@ -4,8 +4,6 @@
 
 * [🔶Dibujo de diagramación del diseño🔶](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Diagrama-De-Relación)
 
-* [🙊Plan de pruebas, inicializar🙊]()
-
      * ⌨️**TAD Sistema Apoyo Risk**⌨️: 
           * 🎩**Conjunto mínimo de datos**🎩:
  
