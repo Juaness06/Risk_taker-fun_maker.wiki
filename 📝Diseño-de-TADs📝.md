@@ -1,5 +1,3 @@
-# 📝Diseño de TADs📝:
-
 * [🔷Diagrama de relaciones🔷]()
 
 * [🔶Dibujo de diagramación del diseño🔶](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Diagrama-De-Relación)
