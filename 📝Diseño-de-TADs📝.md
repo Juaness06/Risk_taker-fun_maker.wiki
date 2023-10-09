@@ -1,8 +1,8 @@
-* [🔷Diagrama de relaciones🔷]()
+* [🔷Diagrama de relaciones🔷](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Diagrama-De-Relación)
 
 * [🔶Dibujo de diagramación del diseño🔶](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Diagrama-De-Relación)
 
-* [🙉Plan de pruebas🙉]()
+* [🙉Plan de pruebas🙉](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/🔨Plan-de-pruebas:-comando-guardar_comprimido)
 
      * ⌨️**TAD Sistema Apoyo Risk**⌨️: 
           * 🎩**Conjunto mínimo de datos**🎩:
@@ -45,9 +45,15 @@
          * buscaC(string), retorna un apuntador a a Continente, esta operación tiene como función buscar un continente cuya referencia la 
            recibe por parámetro como un cadena de caracteres que hace referencia al continente.
 
-         * fortificar, permite al jugador actual mover tropas de un territorio a otro
+         * fortificar(), no retorna nada, permite al jugador actual mover tropas de un territorio a otro
 
-         * atacar, permite al jugador actual iniciar, llevar acabo y terminar un ataque en busca de conquistar un territorio.
+         * atacar(), no retorna nada, permite al jugador actual iniciar, llevar acabo y terminar un ataque en busca de conquistar un 
+           territorio.
+
+         * guardarPartida(std::string), no retorna nada, esta operación guarda la partida en un archivo de texto plano
+
+         * guardarCompimido(std::string), no retorna nada, esta operación tiene como función guardar la partida en un archivo binario con la 
+           codificación de Huffman
 
   * 🗺️**TAD Continente**🗺️: 
 
