@@ -2,6 +2,8 @@
 
 * [🔶Dibujo de diagramación del diseño🔶](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Diagrama-De-Relación)
 
+* [🙉Plan de pruebas🙉]()
+
      * ⌨️**TAD Sistema Apoyo Risk**⌨️: 
           * 🎩**Conjunto mínimo de datos**🎩:
  
@@ -93,7 +95,7 @@
 
        * miMision, no retorna nada, esta operación tiene como función asignarle la misión al jugador.
 
-  * 🔮TAD Misión🔮:
+  * 🔮**TAD Misión**🔮:
 
     * 🎩 **Conjunto mínimo de datos** 🎩:
  
@@ -106,4 +108,71 @@
     * 😵‍💫 **Comportamiento (operaciones básicas)** 😵‍💫:
 
        * Mision(string), esta operación de constructor representa la creación de las misiones.
-   
+
+  * 🍁**HuffmanNodo**🍁:
+
+    * 🎩**Conjunto mínimo de datos**🎩:
+
+       * dato, de tipo carácter, representa el dato que tendrá el nodo
+
+       * freq, de tipo entero no asignado, representa la frecuencia de los caractres
+
+       * der, apuntador de tipo HuffmanNodo, representa el hijo derecho de un nodo
+
+       * izq, apuntador de tipo HuffmanNodo, representa el hijo izquierdo de un nodo
+
+    * 😵‍💫 **Comportamiento (operaciones básicas)** 😵‍💫:
+
+      * HuffmanNodo(), esta operación de constructor tiene como función predeterminar los hijos de nodo en nulo
+
+      * HuffmanNodo(char dato, unsigned int freq), esta operación de constructor tiene como función, hacer un nodo con con un dato y una 
+        frecuencia
+
+      * obtenerHijoIzq(), retorna un apuntador de tipo HuffmanNodo, esta operación tiene como función, obtener el hijo izquierdo 
+
+      * obtenerHijoDer(), retorna un apuntador de tipo HuffmanNodo, esta operación tiene como función, obtener el hijo derecho
+
+      * fijarHijoDer(HuffmanNodo* der), no retorna nada, esta operación tiene como función fijar el hijo del nodo con 
+        el apuntador recibido por parámetro
+
+      * fijarHijoIzq(HuffmanNodo* izq), no retorna nada, esta operación tiene como función fijar el hijo del nodo con 
+        el apuntador recibido por parámetro
+
+      * obtenerFreq(), retorna un dato de tipo entero sin asignar, esta operación tiene como función encontrar la frecuencia 
+
+      * obtenerDato(), retorna un dato de tipo caracter, esta operación tiene como función encontrar la frecuencia
+    
+      * esHoja(), retorna un dato de tipo buleano, esta operación tiene como función verificar si el nodo es una hoja
+
+  * 🌳**HuffmanArbol**🌳:
+
+     * 🎩**Conjunto mínimo de datos**🎩:
+
+        * raiz, apuntador de tipo HuffmanArbol, representa la raíz del árbol
+
+        * codigos, vector de pares de tio caracter y cadena de caracteres, representa el código en binario.
+     
+        * comparar, estructura, representa la comparación entre los nodos
+
+     * 😵‍💫 **Comportamiento (operaciones básicas)** 😵‍💫:
+
+        * HuffmanArbol(), esta operación de constructor tiene como función crear el árbol
+
+        * generarArbol(char dato[], long freq[],int size), esta operación de constructor tiene como función crear el árbol
+    
+        * guardarCodigos(HuffmanNodo *inicio, string str), no retorna nada, esta operación básica tiene como función guardar el código
+
+        * imprimirCodigos(), no retorna nada, esta operación básica tiene como función imprimir el código
+
+        * obtenerCodigo(char caracter), retorna una cadena de caracteres, esta operación básica tiene como función
+
+        * cifrar(string secunecia), retorna una cadena de caracteres, esta operación básica tiene como función transforma de string a binario
+
+        * desCifrar(string cif, long longiSec), retorna una cadena de caracteres, esta operación básica tiene como función, pasar de código 
+          bianrio a una cadena de caracteres
+
+        * deCodificar(HuffmanNodo *nodo, char dir, int &cont, string &des), retorna un apuntador de tipo HuffmanNodo, esta operación básica 
+          tiene como función hacer el proceso de códificar
+        
+        * getRaiz(), retorna un apuntador de tipo HuffmanNodo, esta operación básica tiene como función, esta operación básica tiene como 
+          función obtener la raiz
