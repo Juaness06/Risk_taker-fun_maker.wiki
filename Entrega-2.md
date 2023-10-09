@@ -30,9 +30,9 @@
 
 ## DOCUMENTO DE DISEÑO
 
-* 🙊[Plan de pruebas: comando inicializar](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/🔧Plan-de-pruebas:-comando-inicializar🔧)🙊
+* 🙊[Plan de pruebas: comando guardar_comprimido](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/🔨Plan-de-pruebas:-comando-guardar_comprimido)🙊
 * 📝[TADs](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/📝Diseño-de-TADs📝)📝
-* 🔷[Diagrama de relación]()🔷
+* 🔷[Diagrama de relación](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Diagrama-De-Relación)🔷
 
 * ⌨️Comando `guardar <nombre_archivo`⌨️:
 
