@@ -51,51 +51,93 @@
        Partida de Risk
 
        Jugador: azul
+
        Alberta tiene: 4 tropas
+
        Groenlandia tiene: 4 tropas
+
        Quebec tiene: 4 tropas
+
        Brasil tiene: 4 tropas
+
        India tiene: 10 tropas
+
        Kamchatka tiene: 1 tropas
+
        Siam tiene: 1 tropas
+
        Yakutsk tiene: 1 tropas
+
        Egipto tiene: 1 tropas
+
        Africa del Sur tiene: 1 tropas
+
        Gran Bretana tiene: 1 tropas
+
        Escandinavia tiene: 1 tropas
+
        Europa Occidental tiene: 1 tropas
+
        Nueva Guinea tiene: 1 tropas
 
        Jugador: amarillo
+
        America Central tiene: 6 tropas
+
        Territorio Noroccidental tiene: 6 tropas
+
        Estados Unidos Occidentales tiene: 6 tropas
+
        Peru tiene: 7 tropas
+
        Afghanistan tiene: 1 tropas
+
        Irkutsk tiene: 1 tropas
+
        Medio Oriente tiene: 1 tropas
+
        Siberia tiene: 1 tropas
+
        Congo tiene: 1 tropas
+
        Madagascar tiene: 1 tropas
+
        Islandia tiene: 1 tropas
+
        Europa del Sur tiene: 1 tropas
+
        Australia Oriental tiene: 1 tropas
+
        Australia Occidental tiene: 1 tropas
 
        Jugador: rojo
+
        Alaska tiene: 7 tropas
+
        Estados Unidos Orientales tiene: 9 tropas
+
        Ontario tiene: 4 tropas
+
        Argentina tiene: 13 tropas
+
        Venezuela tiene: 1 tropas
+
        China tiene: 1 tropas
+
        Japon tiene: 1 tropas
+
        Mongolia tiene: 1 tropas
+
        Ural tiene: 1 tropas
+
        Africa Oriental tiene: 1 tropas
+
        Africa del Norte tiene: 1 tropas
+
        Europa del Norte tiene: 1 tropas
+
        Ucrania tiene: 1 tropas
+
        Indonesia tiene: 1 tropas
 
 * ⌨️Comando `guardar_comprimido <nombre_archivo>`⌨️:
