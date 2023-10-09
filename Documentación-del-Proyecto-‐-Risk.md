@@ -6,7 +6,7 @@ Hecho por Hermann Hernández y Juan Esteban Granada
 ⌨️Comando de compilación y encadenación (escribir en la terminal):⌨️
 
 ```
-g++ -std=c++11 -o risk ImplemenTAD.cxx main.cpp
+g++ -o risk main.cpp
 ```
 ⌨️Comando de ejecución (escribir en la terminal):⌨️
 ```
