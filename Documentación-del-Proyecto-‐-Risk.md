@@ -130,4 +130,4 @@ g++ -o risk main.cpp
 
    * 🕐 [Entrega 1](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Entrega-1) 🕐
    
-   * 🕑 [Entrega 2]()🕑
+   * 🕑 [Entrega 2](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Entrega-2)🕑
