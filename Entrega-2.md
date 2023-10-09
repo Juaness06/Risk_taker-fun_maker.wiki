@@ -80,6 +80,8 @@
 
        Nueva Guinea tiene: 1 tropas
 
+
+
        Jugador: amarillo
 
        America Central tiene: 6 tropas
@@ -109,6 +111,8 @@
        Australia Oriental tiene: 1 tropas
 
        Australia Occidental tiene: 1 tropas
+
+
 
        Jugador: rojo
 
