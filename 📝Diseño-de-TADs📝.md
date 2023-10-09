@@ -1,6 +1,4 @@
-* [🔷Diagrama de relaciones🔷](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Diagrama-De-Relación)
-
-* [🔶Dibujo de diagramación del diseño🔶](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Diagrama-De-Relación)
+* [🔷Diagrama de relaciones y dibujo de diseño🔷](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Diagrama-De-Relación)
 
 * [🙉Plan de pruebas🙉](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/🔨Plan-de-pruebas:-comando-guardar_comprimido)
 
