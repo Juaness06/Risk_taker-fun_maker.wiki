@@ -45,6 +45,10 @@
          * buscaC(string), retorna un apuntador a a Continente, esta operación tiene como función buscar un continente cuya referencia la 
            recibe por parámetro como un cadena de caracteres que hace referencia al continente.
 
+         * fortificar, permite al jugador actual mover tropas de un territorio a otro
+
+         * atacar, permite al jugador actual iniciar, llevar acabo y terminar un ataque en busca de conquistar un territorio.
+
   * 🗺️**TAD Continente**🗺️: 
 
     * 🎩 **Conjunto mínimo de datos** 🎩: 
