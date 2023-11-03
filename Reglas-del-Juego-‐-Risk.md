@@ -10,7 +10,7 @@ Risk® es un emocionante juego de mesa por turnos donde la conquista de territor
 
 Para el juego, encontrarás un tablero con 42 territorios diferentes. Estos territorios se agrupan en 6 continentes: América del Norte (Amarillo), América del Sur (Rojo), Europa (Azul), África (Naranja), Asia (Verde) y Oceanía (Morado). ¿Estás emocionado para comenzar a explorar estos territorios y desafiar a tus amigos? ¡Sigue adelante!
 
-| América del Norte | América del Sur | Europa | África | Asia | Australia |
+| América del Norte 🟡 | América del Sur 🔴 | Europa 🔵 | África 🟠 | Asia 🟢 | Australia 🟣 |
 | :---         |     :---      |     :---      |     :---      |     :---      |         :--- |
 | 1. Alaska   | 1. Argentina     | 1. Gran Bretaña    | 1. Congo   | 1. Afghanistán     | 1. Australia Oriental    |
 | 2. Alberta     | 2. Brasil       | 2. Islandia      | 2. África Oriental   | 2. China     | 2. Indonesia    |
