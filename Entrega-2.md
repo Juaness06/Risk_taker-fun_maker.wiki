@@ -32,7 +32,7 @@
 
 * 🙊[Plan de pruebas: comando guardar_comprimido](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/🔨Plan-de-pruebas:-comando-guardar_comprimido)🙊
 * 📝[TADs](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/📝Diseño-de-TADs📝)📝
-* 🔷[Diagrama de relación](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Diagrama-De-Relación)🔷
+* 🔷[Diagrama de relación](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Diagrama-De-Relación-&-Dibujo-De-DIseño)🔷
 
 * ⌨️Comando `guardar <nombre_archivo`⌨️:
 
@@ -154,10 +154,5 @@
 
    * El comando `inicializar <nombre_archivo>` tiene como funcionalidad iniciar una partida con los datos de los jugadores en un archivo .txt, 
      entonces la función para el comando va a tomar un archivo previamente creado y con los datos de este, se crearan los objetos para la 
-     partida y se inicializara automáticamente y en la lineal de comandos se mostrara en signo dólar `$`.
-
-
-
-
-   
-
+     partida y se inicializara automáticamente y en la lineal de comandos se mostrara un mensaje en pantalla: `Se ha inicializado la partida 
+     exitosamente` y despues en la línea de comando en signo dólar `$`.
