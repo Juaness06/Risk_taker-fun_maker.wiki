@@ -152,6 +152,12 @@
 
 * ⌨️Comando `inicializar <nombre_archivo>`⌨️
 
+   * El comando `inicializar <nombre_archivo>` tiene como funcionalidad iniciar una partida con los datos de los jugadores en un archivo .txt, 
+     entonces la función para el comando va a tomar un archivo previamente creado y con los datos de este, se crearan los objetos para la 
+     partida y se inicializara automáticamente y en la lineal de comandos se mostrara en signo dólar `$`.
+
+
+
 
    
 
