@@ -110,17 +110,19 @@ g++ -o risk main.cpp
 
    * ✅Entrega 3✅:
 
+     * [Componentes 1, 2 & 3](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Componente-1,-2-&-3)
+
      * Completar la funcionalidad que aún no haya sido desarrollada de la primera y segunda entregas. Se debe generar un acta de evaluación de 
-       la 
-       entrega anterior (incluirla al principio del documento de diseño) que detalle los comentarios textuales (literales) hechos a la entrega y la forma 
-       en la que se corrigieron, arreglaron o completaron para la tercera entrega.
+       la entrega anterior (incluirla al principio del documento de diseño) que detalle los comentarios textuales (literales) hechos a la 
+       entrega y la forma en la que se corrigieron, arreglaron o completaron para la tercera entrega.
 
-     * Documento de diseño. El documento de diseño debe seguir las pautas de ingeniería que usted ya conoce: descripción de entradas, salidas y 
-       condiciones para el procedimiento principal y las operaciones auxiliares. Para la descripción de los TADs utilizados, debe seguirse la plantilla 
-       definida en clase. Además, se exigirán esquemáticos (diagramas, gráficos, dibujos) que describan el funcionamiento general de las
-       operaciones (comandos) principales.
+     * Documento de diseño. El documento de diseño debe seguir las pautas de ingeniería que usted ya conoce: descripción de entradas, salidas 
+       y condiciones para el procedimiento principal y las operaciones auxiliares. Para la descripción de los TADs utilizados, debe seguirse 
+       la plantilla definida en clase. Además, se exigirán esquemáticos (diagramas, gráficos, dibujos) que describan el funcionamiento general 
+       de las operaciones (comandos) principales.
 
-     * Plan de pruebas. Adjuntar al documento de diseño un plan de pruebas, que siga las pautas vistas en clase, para el comando costo_conquista.
+     * Plan de pruebas. Adjuntar al documento de diseño un plan de pruebas, que siga las pautas vistas en clase, para el comando 
+      `costo_conquista`.
 
      * Código fuente compilable en el compilador gnu-g++ v4.0.0 (mínimo).
 
@@ -130,4 +132,6 @@ g++ -o risk main.cpp
 
    * 🕐 [Entrega 1](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Entrega-1) 🕐
    
-   * 🕑 [Entrega 2](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Entrega-2)🕑
+   * 🕑 [Entrega 2](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Entrega-2) 🕑
+
+   * 🕑 [Entrega 3](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Entrega-3) 🕑
