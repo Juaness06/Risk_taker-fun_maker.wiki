@@ -1,6 +1,10 @@
 * [🔷Diagrama de relaciones y dibujo de diseño🔷](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Diagrama-De-Relación)
 
-* [🙉Plan de pruebas🙉](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/🔨Plan-de-pruebas:-comando-guardar_comprimido)
+* [🙉Plan de pruebas guardar inicializar🙉](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/🔧Plan-de-pruebas:-comando-inicializar🔧)
+
+* [🙉Plan de pruebas guardar comprimido🙉](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/🔨Plan-de-pruebas:-comando-guardar_comprimido)
+
+* [🙉Plan de pruebas costo conquista🙉]()
 
      * ⌨️**TAD Sistema Apoyo Risk**⌨️: 
           * 🎩**Conjunto mínimo de datos**🎩:
