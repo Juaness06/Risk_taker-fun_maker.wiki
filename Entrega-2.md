@@ -50,99 +50,269 @@
 
        Partida de Risk
 
+       Jugador: rojo
+
+       Contienente: America Del Norte
+
+       Territorio:Alaska
+
+       Tropas:22
+
+       Contienente: America Del Norte
+
+       Territorio:Estados Unidos Orientales
+
+       Tropas:1
+
+       Contienente: America Del Norte
+
+       Territorio:Ontario
+
+       Tropas:1
+
+       Contienente: America Del Sur
+
+       Territorio:Argentina
+
+       Tropas:1
+
+       Contienente: America Del Sur
+
+       Territorio:Venezuela
+
+       Tropas:1
+
+       Contienente: Asia
+
+       Territorio:China
+
+       Tropas:1
+
+       Contienente: Asia
+
+       Territorio:Japon
+
+       Tropas:1
+
+       Contienente: Asia
+
+       Territorio:Mongolia
+
+       Tropas:1
+
+       Contienente: Asia
+
+       Territorio:Ural
+
+       Tropas:1
+
+       Contienente: Africa
+
+       Territorio:Africa Oriental
+
+       Tropas:1
+
+       Contienente: Africa
+
+       Territorio:Africa del Norte
+
+       Tropas:1
+
+       Contienente: Europa
+
+       Territorio:Europa del Norte
+
+       Tropas:1
+
+       Contienente: Europa
+
+       Territorio:Ucrania
+
+       Tropas:1
+
+       Contienente: Australia
+
+       Territorio:Indonesia
+
+       Tropas:1
+
+
+
+
        Jugador: azul
 
-       Alberta tiene: 4 tropas
+       Contienente: America Del Norte
 
-       Groenlandia tiene: 4 tropas
+       Territorio:Alberta
 
-       Quebec tiene: 4 tropas
+       Tropas:22
 
-       Brasil tiene: 4 tropas
+       Contienente: America Del Norte
 
-       India tiene: 10 tropas
+       Territorio:Groenlandia
 
-       Kamchatka tiene: 1 tropas
+       Tropas:1
 
-       Siam tiene: 1 tropas
+       Contienente: America Del Norte
 
-       Yakutsk tiene: 1 tropas
+       Territorio:Quebec
 
-       Egipto tiene: 1 tropas
+       Tropas:1
 
-       Africa del Sur tiene: 1 tropas
+       Contienente: America Del Sur
 
-       Gran Bretana tiene: 1 tropas
+       Territorio:Brasil
 
-       Escandinavia tiene: 1 tropas
+       Tropas:1
 
-       Europa Occidental tiene: 1 tropas
+       Contienente: Asia
 
-       Nueva Guinea tiene: 1 tropas
+       Territorio:India
+
+       Tropas:1
+
+       Contienente: Asia
+
+       Territorio:Kamchatka
+
+       Tropas:1
+
+       Contienente: Asia
+
+       Territorio:Siam
+
+       Tropas:1
+
+       Contienente: Asia
+
+       Territorio:Yakutsk
+
+       Tropas:1
+
+       Contienente: Africa
+
+       Territorio:Egipto
+
+       Tropas:1
+
+       Contienente: Africa
+
+       Territorio:Africa del Sur
+
+       Tropas:1
+
+       Contienente: Europa
+
+       Territorio:Gran Bretana
+
+       Tropas:1
+
+       Contienente: Europa
+
+       Territorio:Escandinavia
+
+       Tropas:1
+
+       Contienente: Europa
+
+       Territorio:Europa Occidental
+
+       Tropas:1
+
+       Contienente: Australia
+
+       Territorio:Nueva Guinea
+
+       Tropas:1
+
 
 
 
        Jugador: amarillo
 
-       America Central tiene: 6 tropas
+       Contienente: America Del Norte
 
-       Territorio Noroccidental tiene: 6 tropas
+       Territorio:America Central
 
-       Estados Unidos Occidentales tiene: 6 tropas
+       Tropas:22
 
-       Peru tiene: 7 tropas
+       Contienente: America Del Norte
 
-       Afghanistan tiene: 1 tropas
+       Territorio:Territorio Noroccidental
 
-       Irkutsk tiene: 1 tropas
+       Tropas:1
 
-       Medio Oriente tiene: 1 tropas
+       Contienente: America Del Norte
 
-       Siberia tiene: 1 tropas
+       Territorio:Estados Unidos Occidentales
 
-       Congo tiene: 1 tropas
+       Tropas:1
 
-       Madagascar tiene: 1 tropas
+       Contienente: America Del Sur
 
-       Islandia tiene: 1 tropas
+       Territorio:Peru
 
-       Europa del Sur tiene: 1 tropas
+       Tropas:1
 
-       Australia Oriental tiene: 1 tropas
+       Contienente: Asia
 
-       Australia Occidental tiene: 1 tropas
+       Territorio:Afghanistan
 
+       Tropas:1
 
+       Contienente: Asia
 
-       Jugador: rojo
+       Territorio:Irkutsk
 
-       Alaska tiene: 7 tropas
+       Tropas:1
 
-       Estados Unidos Orientales tiene: 9 tropas
+       Contienente: Asia
 
-       Ontario tiene: 4 tropas
+       Territorio:Medio Oriente
 
-       Argentina tiene: 13 tropas
+       Tropas:1
 
-       Venezuela tiene: 1 tropas
+       Contienente: Asia
 
-       China tiene: 1 tropas
+       Territorio:Siberia
 
-       Japon tiene: 1 tropas
+       Tropas:1
 
-       Mongolia tiene: 1 tropas
+       Contienente: Africa
 
-       Ural tiene: 1 tropas
+       Territorio:Congo
 
-       Africa Oriental tiene: 1 tropas
+       Tropas:1
 
-       Africa del Norte tiene: 1 tropas
+       Contienente: Africa
 
-       Europa del Norte tiene: 1 tropas
+       Territorio:Madagascar
 
-       Ucrania tiene: 1 tropas
+       Tropas:1
 
-       Indonesia tiene: 1 tropas
+       Contienente: Europa
+
+       Territorio:Islandia
+
+       Tropas:1
+
+       Contienente: Europa
+
+       Territorio:Europa del Sur
+
+       Tropas:1
+
+       Contienente: Australia
+
+       Territorio:Australia Oriental
+
+       Tropas:1
+
+       Contienente: Australia
+
+       Territorio:Australia Occidental
+
+       Tropas:1
 
 * ⌨️Comando `guardar_comprimido <nombre_archivo>`⌨️:
 
