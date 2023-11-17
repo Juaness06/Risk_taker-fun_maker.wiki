@@ -64,6 +64,10 @@
          * guardarCompimido(std::string), no retorna nada, esta operación tiene como función guardar la partida en un archivo binario con la 
            codificación de Huffman
 
+         * costoConquista(std::string), no retorna nada,
+
+         * conquistaMasBarata(std::string), no retorna nada,
+
   * 🗺️**TAD Continente**🗺️: 
 
     * 🎩 **Conjunto mínimo de datos** 🎩: 
@@ -196,3 +200,43 @@
         
         * getRaiz(), retorna un apuntador de tipo HuffmanNodo, esta operación básica tiene como función, esta operación básica tiene como 
           función obtener la raiz
+
+  * ❇️**Tablero**❇️:
+
+    * 🎩**Conjunto mínimo de datos**🎩:
+
+      * territorios, vector de tipo T (plantilla), representa los vértices dentro del grafo
+
+      * matriz_dayacencia, multi vector de tipo U (plantilla), representa la matriz de adyacencia donde se podrá ver las conexiones entre los 
+        vértice.
+
+    * 😵‍💫 **Comportamiento (operaciones básicas)** 😵‍💫:
+
+      * buscarTerritorio(T territorio), retorna un dato de tipo booleano, esta operación básica tiene como función revisar dentro del vector 
+        de territorios si el territorio mandado por parámetro existe dentro del vector.
+
+      * indiceTerritorio(T territorio), retorna in dato de tipo entero, esta operación básica tiene como función retornar el índice en el que 
+        esta la ubicado el territorio dentro del vector de territorios.
+
+      * insetarTerritorio(T territorio), retorna un dato de tipo booleano, esta operación básica tiene como función revisar si el territorio 
+        se inserto en el vector de territorios y agrandar el tamaño de la matriz de adyacencia
+
+      * InsertarCamino(T territorio, T territorio2, U peso), retorna un dato de tipo booleano, esta operación básica tiene como función 
+        asignarle la conexión a los dos territorios con el peso.
+
+      * buscarCamino(T territorio1, T territorio2), retorna un dato de tipo booleano, esta operación básica tiene como función verificar si 
+        existe una conexión entre los dos territorios mandados por parámetro
+
+      * valorConexion(T territorio1, T territorio2), retorna un dato de tipo booleano, esta operación básica tiene como función retornar el 
+        valor de la conexión entre los dos territorios.
+
+      * prim(T territorio), no retorna nada, representa la ejecución del algoritmo de Prim sobre el territorio mandado por parámetro.
+
+      * dijkstra(T territorio), no retorna nada, representa la ejecución del algoritmo de dijkstra sobre el territorio mandado por parámetro.
+
+         
+
+
+
+
+
