@@ -23,7 +23,14 @@
                 cantidad de jugadores asignados en crearPartida().
 
               * repartirTropas(Partida *partidaAct), no retorna nada, esta operación tiene como función repartir la tropas en los territorios 
-                previamente repartidos por el usuario.  
+                previamente repartidos por el usuario.
+
+              * accionesTurno(Partida *partidaAct), no retorna nada, esta operación tiene como función hacer el manejo interno de los turnos 
+                de los jugadores que se encuntran en la partida.
+
+              * reanudarPartida(std::string nombreArchivo), no retorna nada, esta operación básica representa la función para el comando 
+                `inicializar <nombre_archivo`, a partir de un nombre de archivo recibido por parametro se iniciara una partida con los datos 
+                 de este.
 
    * 📌**TAD Partida**📌: 
 
@@ -85,6 +92,7 @@
           * uniInfanteria, entero, representa la cantidad actual de unidades de infantería en el territorio.
 
     * 😵‍💫 **Comportamiento (operaciones básicas)** 😵‍💫:
+
          * Territorio(string), esta operación de constructor tiene como función asignarle un nombre al territorio dado por el parámetro y 
            predeterminar el dueño actual del territorio.
 
@@ -178,7 +186,7 @@
 
         * obtenerCodigo(char caracter), retorna una cadena de caracteres, esta operación básica tiene como función
 
-        * cifrar(string secunecia), retorna una cadena de caracteres, esta operación básica tiene como función transforma de string a binario
+        * cifrar(std::string sec), retorna una cadena de caracteres, esta operación básica tiene como función transforma de string a binario
 
         * desCifrar(string cif, long longiSec), retorna una cadena de caracteres, esta operación básica tiene como función, pasar de código 
           bianrio a una cadena de caracteres
