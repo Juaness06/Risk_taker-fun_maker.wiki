@@ -32,6 +32,17 @@
                 `inicializar <nombre_archivo`, a partir de un nombre de archivo recibido por parametro se iniciara una partida con los datos 
                  de este.
 
+             * inicializarTablero(), no retorna nada, esta operación básica tiene como función crear el tablero de juego osea, el grafo 
+               completo y crea las conexiones entre los territorios.
+
+             * actTableroInfoActual(), no retorna nada, esta operación básica tiene como función actualizar el tablero de juego con las nuevas 
+               conexiones.
+
+             * costoConquista(std::string), no retorna nada,
+
+             * conquistaMasBarata(Partida *partidaAct), no retorna nada, esta operación básica tiene como función hacer ejecutar las 
+               funcionalidades del comando `conquista_mas_barata`
+
    * 📌**TAD Partida**📌: 
 
      * 🎩 **Conjunto mínimo de datos** 🎩: 
@@ -64,9 +75,7 @@
          * guardarCompimido(std::string), no retorna nada, esta operación tiene como función guardar la partida en un archivo binario con la 
            codificación de Huffman
 
-         * costoConquista(std::string), no retorna nada,
-
-         * conquistaMasBarata(std::string), no retorna nada,
+         * actualizarMatrizTropas(std::string territorio, int cantidadTropas), esta operación básica tiene actualizar la matriz de adyacencia.
 
   * 🗺️**TAD Continente**🗺️: 
 
@@ -133,7 +142,7 @@
 
        * Mision(string), esta operación de constructor representa la creación de las misiones.
 
-  * 🍁**HuffmanNodo**🍁:
+   * 🍁**HuffmanNodo**🍁:
 
     * 🎩**Conjunto mínimo de datos**🎩:
 
@@ -233,10 +242,3 @@
       * prim(T territorio), no retorna nada, representa la ejecución del algoritmo de Prim sobre el territorio mandado por parámetro.
 
       * dijkstra(T territorio), no retorna nada, representa la ejecución del algoritmo de dijkstra sobre el territorio mandado por parámetro.
-
-         
-
-
-
-
-
