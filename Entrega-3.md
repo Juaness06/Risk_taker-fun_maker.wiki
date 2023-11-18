@@ -37,4 +37,95 @@
        
 * ⌨️Comando `conquista_mas_barata`⌨️:
 
-     * El comando `conquista_mas_barata` tiene como funcionalidad
+     * El comando `conquista_mas_barata` tiene como funcionalidad encontrar la conquista mas barata posible, esto lo hace viendo primero 
+       cuales los los territorios vecinos a los territorios del jugador actual. Esta será la conquista mas barata ya que, si se quiere llegar 
+       a un territorio mas lejano de los vecinos aumentara en costo considerablemente. Cuando ejecutamos el comando, este tomara en cuenta los 
+       territorios del jugador en turno, si es para el turno rojo, se nos mostrara un mensaje por pantalla que se ve así:
+
+        En el territorio: Alaska, la conquista mas barata es:
+        Para el territorio "Territorio Noroccidental" con costo de: 1 tropas
+        Para el territorio "Kamchatka" con costo de: 1 tropas
+
+        En el territorio: Estados Unidos Orientales, la conquista mas barata es:
+        Para el territorio "Ontario" con costo de: 1 tropas
+        Para el territorio "Quebec" con costo de: 1 tropas
+        Para el territorio "Estados Unidos Occidentales" con costo de: 1 tropas
+
+        En el territorio: Ontario, la conquista mas barata es:
+        Para el territorio "Groenlandia" con costo de: 1 tropas
+       Para el territorio "Territorio Noroccidental" con costo de: 1 tropas
+       Para el territorio "Quebec" con costo de: 1 tropas
+       Para el territorio "Estados Unidos Occidentales" con costo de: 1 tropas
+
+       En el territorio: Argentina, la conquista mas barata es:
+       Para el territorio "Brasil" con costo de: 1 tropas
+       Para el territorio "Peru" con costo de: 1 tropas
+
+       En el territorio: Venezuela, la conquista mas barata es:
+       Para el territorio "Brasil" con costo de: 1 tropas
+       Para el territorio "Peru" con costo de: 1 tropas
+
+       En el territorio: China, la conquista mas barata es:
+       Para el territorio "Afghanistan" con costo de: 1 tropas
+       Para el territorio "India" con costo de: 1 tropas
+       Para el territorio "Mongolia" con costo de: 1 tropas
+       Para el territorio "Siam" con costo de: 1 tropas
+       Para el territorio "Siberia" con costo de: 1 tropas
+       Para el territorio "Ural" con costo de: 1 tropas
+
+       En el territorio: Japon, la conquista mas barata es:
+       Para el territorio "Kamchatka" con costo de: 1 tropas
+       Para el territorio "Mongolia" con costo de: 1 tropas
+
+       En el territorio: Mongolia, la conquista mas barata es:
+       Para el territorio "China" con costo de: 1 tropas
+       Para el territorio "Irkutsk" con costo de: 1 tropas
+       Para el territorio "Japon" con costo de: 1 tropas
+       Para el territorio "Kamchatka" con costo de: 1 tropas
+       Para el territorio "Siberia" con costo de: 1 tropas
+
+       En el territorio: Ural, la conquista mas barata es:
+       Para el territorio "Ucrania" con costo de: 1 tropas
+       Para el territorio "Afghanistan" con costo de: 1 tropas
+       Para el territorio "China" con costo de: 1 tropas
+       Para el territorio "Siberia" con costo de: 1 tropas
+
+       En el territorio: Africa Oriental, la conquista mas barata es:
+       Para el territorio "Congo" con costo de: 1 tropas
+       Para el territorio "Egipto" con costo de: 1 tropas
+       Para el territorio "Madagascar" con costo de: 1 tropas
+       Para el territorio "Africa Del Norte" con costo de: 1 tropas
+       Para el territorio "Africa Del Sur" con costo de: 1 tropas
+
+       En el territorio: Africa Del Norte, la conquista mas barata es:
+       Para el territorio "Brasil" con costo de: 1 tropas
+       Para el territorio "Europa Del Sur" con costo de: 1 tropas
+       Para el territorio "Europa Occidental" con costo de: 1 tropas
+       Para el territorio "Congo" con costo de: 1 tropas
+       Para el territorio "Africa Oriental" con costo de: 1 tropas
+       Para el territorio "Egipto" con costo de: 1 tropas
+
+       En el territorio: Europa Del Norte, la conquista mas barata es:
+       Para el territorio "Gran Bretana" con costo de: 1 tropas
+       Para el territorio "Escandinavia" con costo de: 1 tropas
+       Para el territorio "Europa Del Sur" con costo de: 1 tropas
+       Para el territorio "Ucrania" con costo de: 1 tropas
+       Para el territorio "Europa Occidental" con costo de: 1 tropas
+
+       En el territorio: Ucrania, la conquista mas barata es:
+       Para el territorio "Europa Del Norte" con costo de: 1 tropas
+       Para el territorio "Escandinavia" con costo de: 1 tropas
+       Para el territorio "Europa Del Sur" con costo de: 1 tropas
+       Para el territorio "Afghanistan" con costo de: 1 tropas
+       Para el territorio "Medio Oriente" con costo de: 1 tropas
+       Para el territorio "Ural" con costo de: 1 tropas
+
+       En el territorio: Indonesia, la conquista mas barata es:
+       Para el territorio "Siam" con costo de: 1 tropas
+       Para el territorio "Australia Oriental" con costo de: 1 tropas
+       Para el territorio "Nueva Guinea" con costo de: 1 tropas
+      
+      El comando va a mostrar los territorios vecinos de los territorios que el jugador rojo posee, y únicamente mostrara los de menor costo, 
+      como se puede ver hay muchos territorios con una tropa ya que de esa manera estan asignas las tropas en el tablero de juego, osea la 
+      matriz de adyacencia.
+
