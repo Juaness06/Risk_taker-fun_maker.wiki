@@ -1,6 +1,4 @@
-
-![Diagrama de Relación entre TADs ](https://github.com/Juaness06/Risk_taker-fun_maker/assets/145784527/096feff8-6c4b-4520-a07b-7ac731773e64)
-
+![Diagrama de Relación entre TADs final](https://github.com/Juaness06/Risk_taker-fun_maker/assets/134427814/69149139-72e9-4dfb-bae2-a84e8d147057)
 
 ![diagrama p](https://github.com/Juaness06/Risk_taker-fun_maker/assets/134427814/c437b4a9-3c11-4440-8c62-534d4c42bf7b)
 
