@@ -1,4 +1,5 @@
-![image](https://github.com/Juaness06/Risk_taker-fun_maker/assets/134427814/b9c886ef-86d5-440f-b68d-27be94dbf632)
+
+![image](https://github.com/Juaness06/Risk_taker-fun_maker/assets/134427814/cc75c0af-59a7-4648-aaab-0a6e5830eef5)
 
 
 ## Caso: Digitamos un territorio que no es nuestro:
