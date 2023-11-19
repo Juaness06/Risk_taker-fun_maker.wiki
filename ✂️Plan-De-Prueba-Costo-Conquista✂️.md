@@ -1,84 +1,59 @@
-![plan de pruebas2](https://github.com/Juaness06/Risk_taker-fun_maker/assets/134427814/66f07c89-fa3e-43ea-a7b0-5102c46d029f)
+![image](https://github.com/Juaness06/Risk_taker-fun_maker/assets/134427814/b9c886ef-86d5-440f-b68d-27be94dbf632)
+
 
 ## Caso: Digitamos un territorio que no es nuestro:
 
-  Cuando escribimos en la línea de comandos el siguiente comando: `guardar_comprimido 1234` en la pantalla tenemos los siguientes mensajes 
+  Cuando escribimos en la línea de comandos el siguiente comando: `costo_conquista Alberta` en la pantalla tenemos los siguientes mensajes 
   
-  `El archivo se creo correctamente`
+  
+  ![image](https://github.com/Juaness06/Risk_taker-fun_maker/assets/134427814/17a02a25-024e-4a6c-8f97-451462f3e4b4)
 
-  `El archivo fue guardado correctamente`
 
-  `La partida ha sido guardada correctamente`
-
-  En el sistema de apoyo va permitir digitar numero ya que como el dato de entrada es una cadena de caracteres, el sistema de apoyo lo va a 
-  reconocer como una cadena y no como un dato de tipo entero. Los mensajes por pantalla nos indicaran que el archivo se crea y en el proceso 
-  se va escribiendo en el los datos de la partida y sucesivamente un mensaje de confirmación que es: `La partida ha sido guardada 
-  correctamente`.
+  El sistema de apoyo sacara la ruta mas corta con algún territorio que no le pertenezca, esto lo hace mediante al recorrido distintas 
+  condiciones entre los los objetos del jugador que involucren el territorio y sus tropas.
 
 ## Caso: Digitamos un territorio propio:
 
-  Cuando escribimos en la línea de comandos el siguiente comando: `guardar_comprimido partida1.txt` en la pantalla tenemos los siguientes 
-  mensajes:
+  Cuando escribimos en la línea de comandos el siguiente comando: `costo_conquista Japon` donde, Japón es un territorio del cual somos 
+  dueños, entonces se mostrara el siguiente mensaje por pantalla:
 
-  `El archivo se creo correctamente`
+  
+  ![image](https://github.com/Juaness06/Risk_taker-fun_maker/assets/134427814/ebc84ba8-b312-4f1a-b939-66f927419bac)
 
-  `El archivo fue guardado correctamente`
 
-  `La partida ha sido guardada correctamente`
-
-  El sistema va permitir digitar '.txt' ya que como el dato de entrada es una cadena de caracteres, el sistema de apoyo lo va a reconocer 
-  como una cadena completa, la función interna del comando no tiene contemplada alguna separación por ' . ' en la creación del archivo, la 
-  manera como la función escoge el formato del archivo es, añadirá una cadena a la cadena digitada por el usuario que es `'.bin'` y lo guarda en una variable que se va utilizar como el nombre del archivo. Los mensajes por pantalla nos indicaran que el archivo se crea y en el proceso 
-  se va escribiendo en el los datos de la partida y sucesivamente un mensaje de confirmación que es: `La partida ha sido guardada correctamente`.
- 
-  `El archivo se creo correctamente`
-
-  `El archivo fue guardado correctamente`
-
-  `La partida ha sido guardada correctamente`
+  El sistema de apoyo nos mostrara este mensaje de esta forma ya que, como Japón es un territorio de nuestra propiedad eso quiere decir que va 
+  a tener costo 0, entonces al no tener prácticamente costo no genera una ruta.
 
 ## Caso: Digitamos un numero:
 
-   Cuando escribimos en la línea de comandos el siguiente comando: `guardar_comprimido partida binario` en la pantalla tenemos los siguientes 
+   Cuando escribimos en la línea de comandos el siguiente comando: `costo_conquista 6` en la pantalla tenemos los siguientes 
    mensajes:
 
-   `El archivo se creo correctamente`
+   
+  ![image](https://github.com/Juaness06/Risk_taker-fun_maker/assets/134427814/caedc8ae-bfae-43df-a5b0-3f437aa543de)
 
-   `El archivo fue guardado correctamente`
 
-   `La partida ha sido guardada correctamente`
-
-   El sistema de apoyo permite digitar el nombre del archivo con espacios debido a que como recibe una cadena de caracteres la reconoce como 
-   tal Los mensajes por pantalla nos indicaran que el archivo se crea y en el proceso se va escribiendo en el los datos de la partida y 
-   sucesivamente un mensaje de confirmación que es: `La partida ha sido guardada correctamente`.
+   En la funcionalidad del comando esta recibe un string como parametro, el string lo busca dentro de los territorios existentes, como no lo 
+   encuentra, muestra este mensaje por pantalla.
 
 ## Caso: Digitamos un territorio que no existe: 
 
-   Cuando escribimos en la línea de comandos el siguiente comando: `guardar_comprimido partida2.bin` en la pantalla tenemos los siguientes 
+   Cuando escribimos en la línea de comandos el siguiente comando: `costo_conquista Colombia` en la pantalla tenemos los siguientes 
    mensajes:
 
-  `El archivo se creo correctamente`
+  
+  ![image](https://github.com/Juaness06/Risk_taker-fun_maker/assets/134427814/d3205e2b-7c23-48ac-95a3-e68c9c21124e)
 
-  `El archivo fue guardado correctamente`
 
-  `La partida ha sido guardada correctamente`
-
-  El sistema va permitir digitar '.bin' ya que como el dato de entrada es una cadena de caracteres, el sistema de apoyo lo va a reconocer 
-  como una cadena completa, la función interna del comando no tiene contemplada alguna separación por ' . ' en la creación del archivo, la 
-  manera como la función escoge el formato del archivo es, añadirá una cadena a la cadena digitada por el usuario que es `'.bin'` y lo guarda 
-  en una variable que se va utilizar como el nombre del archivo. Los mensajes por pantalla nos indicaran que el archivo se crea y en el 
-  proceso se va escribiendo en el los datos de la partida y sucesivamente un mensaje de confirmación que es: `La partida ha sido guardada 
-  correctamente`.
+  En la funcionalidad del comando esta recibe un string como parametro, el string lo busca dentro de los territorios existentes, como no lo 
+  encuentra, muestra este mensaje por pantalla.
 
 ## Caso: No Digitamos un territorio
+    
+   Cuando escribimos en la línea de comandos el siguiente comando: `costo_conquista` en la pantalla tenemos los siguientes 
+   mensajes:
 
+   ![image](https://github.com/Juaness06/Risk_taker-fun_maker/assets/134427814/1184bdaf-40f1-4af2-94b5-7e266dd2a649)
 
-
-![image](https://github.com/Juaness06/Risk_taker-fun_maker/assets/134427814/81473dbe-d016-4e3d-b5d9-47def2e7b91d)
-
-
-![image](https://github.com/Juaness06/Risk_taker-fun_maker/assets/134427814/d4e4db80-47b4-4e5c-8435-3812b2add34d)
-
-
-
-
+   En la funcionalidad del comando esta recibe un string como parametro, para que se pueda usar el comadno es nesesario que se cumpla la 
+   condición de que por lo menos haya un string seguido de un espacio despues del `costo_conquista`
