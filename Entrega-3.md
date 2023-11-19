@@ -27,7 +27,7 @@
 
 ## DOCUMENTO DE DISEÑO
 
-* 🙊[Plan de pruebas: comando costo_conquista]()🙊
+* 🙊[Plan de pruebas: comando costo_conquista](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/✂%EF%B8%8FPlan-De-Prueba-Costo-Conquista✂%EF%B8%8F)🙊
 * 📝[TADs](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/📝Diseño-de-TADs📝)📝
 * 🔷[Diagrama de relación](https://github.com/Juaness06/Risk_taker-fun_maker/wiki/Diagrama-De-Relación-&-Dibujo-De-DIseño)🔷
 
