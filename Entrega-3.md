@@ -192,7 +192,6 @@
 
        Para el territorio "Nueva Guinea" con costo de: 1 tropas
 
-      
-      El comando va a mostrar los territorios vecinos de los territorios que el jugador rojo posee, y únicamente mostrara los de menor costo, 
+    * El comando va a mostrar los territorios vecinos de los territorios que el jugador rojo posee, y únicamente mostrara los de menor costo, 
       como se puede ver hay muchos territorios con una tropa ya que de esa manera estan asignas las tropas en el tablero de juego, osea la 
       matriz de adyacencia.
