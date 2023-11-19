@@ -38,7 +38,8 @@
              * actTableroInfoActual(), no retorna nada, esta operación básica tiene como función actualizar el tablero de juego con las nuevas 
                conexiones.
 
-             * costoConquista(std::string), no retorna nada,
+             * costoConquista(std::string), no retorna nada, esta operación básica tiene como función, usar el algoritmo de Dijsktra para 
+               encontrar la ruta de menor costo entre un territorio propio del usuario y el territorio dado por el usuario.
 
              * conquistaMasBarata(Partida *partidaAct), no retorna nada, esta operación básica tiene como función hacer ejecutar las 
                funcionalidades del comando `conquista_mas_barata`
@@ -144,38 +145,38 @@
 
    * 🍁**HuffmanNodo**🍁:
 
-    * 🎩**Conjunto mínimo de datos**🎩:
+      * 🎩**Conjunto mínimo de datos**🎩:
 
-       * dato, de tipo carácter, representa el dato que tendrá el nodo
+         * dato, de tipo carácter, representa el dato que tendrá el nodo
 
-       * freq, de tipo entero no asignado, representa la frecuencia de los caractres
+         * freq, de tipo entero no asignado, representa la frecuencia de los caractres
 
-       * der, apuntador de tipo HuffmanNodo, representa el hijo derecho de un nodo
+         * der, apuntador de tipo HuffmanNodo, representa el hijo derecho de un nodo
 
-       * izq, apuntador de tipo HuffmanNodo, representa el hijo izquierdo de un nodo
+         * izq, apuntador de tipo HuffmanNodo, representa el hijo izquierdo de un nodo
 
-    * 😵‍💫 **Comportamiento (operaciones básicas)** 😵‍💫:
+      * 😵‍💫 **Comportamiento (operaciones básicas)** 😵‍💫:
 
-      * HuffmanNodo(), esta operación de constructor tiene como función predeterminar los hijos de nodo en nulo
+        * HuffmanNodo(), esta operación de constructor tiene como función predeterminar los hijos de nodo en nulo
 
-      * HuffmanNodo(char dato, unsigned int freq), esta operación de constructor tiene como función, hacer un nodo con con un dato y una 
-        frecuencia
+        * HuffmanNodo(char dato, unsigned int freq), esta operación de constructor tiene como función, hacer un nodo con con un dato y una 
+          frecuencia
 
-      * obtenerHijoIzq(), retorna un apuntador de tipo HuffmanNodo, esta operación tiene como función, obtener el hijo izquierdo 
+        * obtenerHijoIzq(), retorna un apuntador de tipo HuffmanNodo, esta operación tiene como función, obtener el hijo izquierdo 
 
-      * obtenerHijoDer(), retorna un apuntador de tipo HuffmanNodo, esta operación tiene como función, obtener el hijo derecho
+        * obtenerHijoDer(), retorna un apuntador de tipo HuffmanNodo, esta operación tiene como función, obtener el hijo derecho
 
-      * fijarHijoDer(HuffmanNodo* der), no retorna nada, esta operación tiene como función fijar el hijo del nodo con 
-        el apuntador recibido por parámetro
+        * fijarHijoDer(HuffmanNodo* der), no retorna nada, esta operación tiene como función fijar el hijo del nodo con 
+          el apuntador recibido por parámetro
 
-      * fijarHijoIzq(HuffmanNodo* izq), no retorna nada, esta operación tiene como función fijar el hijo del nodo con 
-        el apuntador recibido por parámetro
+        * fijarHijoIzq(HuffmanNodo* izq), no retorna nada, esta operación tiene como función fijar el hijo del nodo con 
+          el apuntador recibido por parámetro
 
-      * obtenerFreq(), retorna un dato de tipo entero sin asignar, esta operación tiene como función encontrar la frecuencia 
+        * obtenerFreq(), retorna un dato de tipo entero sin asignar, esta operación tiene como función encontrar la frecuencia 
 
-      * obtenerDato(), retorna un dato de tipo caracter, esta operación tiene como función encontrar la frecuencia
+        * obtenerDato(), retorna un dato de tipo caracter, esta operación tiene como función encontrar la frecuencia
     
-      * esHoja(), retorna un dato de tipo buleano, esta operación tiene como función verificar si el nodo es una hoja
+        * esHoja(), retorna un dato de tipo buleano, esta operación tiene como función verificar si el nodo es una hoja
 
   * 🌳**HuffmanArbol**🌳:
 
@@ -241,4 +242,5 @@
 
       * prim(T territorio), no retorna nada, representa la ejecución del algoritmo de Prim sobre el territorio mandado por parámetro.
 
-      * dijkstra(T territorio), no retorna nada, representa la ejecución del algoritmo de dijkstra sobre el territorio mandado por parámetro.
+      * dijkstra(T territorio), vector de pares de tipo T (plantilla), representa la ejecución del algoritmo de dijkstra sobre el territorio 
+        mandado por parámetro.
